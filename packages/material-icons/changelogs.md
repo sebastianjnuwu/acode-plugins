@@ -1,17 +1,27 @@
-# 📌 Change Log
+# Changelog
 
----
-## • Version 2.0.0 (2026-10-04)
+All notable changes to **Material Icons** are documented in this file.
 
-- Migrated to the new `fileIcons` pack API (CodeMirror / Acode 1012+). Removed the legacy Ace CSS injection.
-- Icons now load from a single data-URI stylesheet instead of ~800 individual SVG requests.
-- Synced with vscode-material-icon-theme upstream: ~240 new icons (copilot, cursor, biome, astro-config, nx, toml…) and 1400+ new file/folder associations.
+## [2.0.0] - 2026-10-04
+
+### Added
+
+- Synced with `vscode-material-icon-theme` upstream: ~240 new icons (`copilot`, `cursor`, `biome`, `astro-config`, `nx`, `toml`, etc.) and 1,400+ new file/folder associations.
 - Added generic `document` fallback icon for unmatched files.
-- Fixed off-center/clipped artwork (`git`, `vue`, `hex`, `roblox`, `codeowners`, `adonis`, `moonscript`) and normalized viewBoxes.
-- Added missing mappings for `js`, `ts`, `html`, `php` and dotfiles (`.env`, `.npmrc`, …).
-- New Go-powered build (`npm run build` in ~3s).
+- Added missing mappings for `js`, `ts`, `html`, `php`, and dotfiles (`.env`, `.npmrc`, etc.).
 
----
-## • Version 1.2.4
+### Changed
+
+- Migrated to the new `fileIcons` pack API (CodeMirror / Acode `1011+`) and removed legacy Ace CSS injection.
+- Consolidated icons into a single data-URI stylesheet instead of ~800 individual SVG requests.
+- Migrated build pipeline to Go (`npm run build` in ~3s).
+
+### Fixed
+
+- Fixed off-center and clipped artwork (`git`, `vue`, `hex`, `roblox`, `codeowners`, `adonis`, `moonscript`) and normalized SVG `viewBox` attributes.
+
+## [1.2.4]
+
+### Changed
 
 - Legacy Ace-based icon injection (deprecated).

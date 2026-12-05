@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.2.0/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "formatter": {
     "enabled": true,
     "indentStyle": "space",
@@ -9,7 +9,7 @@
   "linter": {
     "enabled": true,
     "rules": {
-      "recommended": true
+      "preset": "recommended"
     }
   },
   "assist": {
@@ -20,6 +20,6 @@
     }
   },
   "files": {
-    "includes": ["**", "!node_modules", "!.acode"]
+    "includes": ["**", "!node_modules", "!.acode", "!icons"]
   }
 }
