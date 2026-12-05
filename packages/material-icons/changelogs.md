@@ -2,6 +2,12 @@
 
 All notable changes to **Material Icons** are documented in this file.
 
+## [2.0.1] - 2026-12-05
+
+### Changed
+- Standardized plugin README and changelog documentation.
+- Updated Biome configuration and code formatting.
+
 ## [2.0.0] - 2026-10-04
 
 ### Added

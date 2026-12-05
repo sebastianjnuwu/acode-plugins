@@ -2,6 +2,12 @@
 
 All notable changes to **Eruda Acode** are documented in this file.
 
+## [1.0.9] - 2026-12-05
+
+### Changed
+- Standardized plugin README and changelog documentation.
+- Updated Biome configuration and code formatting.
+
 ## [1.0.8]
 
 ### Changed

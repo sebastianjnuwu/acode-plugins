@@ -24,10 +24,10 @@
 
 | Icon | Plugin | Version | Min Acode | Description | Links |
 | :---: | :--- | :---: | :---: | :--- | :--- |
-| <img src="./packages/acode-eruda/icon.png" width="32" alt="Eruda" /> | **Eruda** | `1.0.8` | `260+` | Mobile developer console to inspect DOM, network requests, and console logs. | [Source](./packages/acode-eruda) · [Store](https://acode.app/plugin/sebastianjnuwu.acode.eruda) |
-| <img src="./packages/material-icons/icon.png" width="32" alt="Material Icons" /> | **Material Icons** | `2.0.0` | `1011+` | Minimalist Material icon pack for files and folders in Acode. | [Source](./packages/material-icons) · [Store](https://acode.app/plugin/sebastianjnuwu.material.icons) |
-| <img src="./packages/symbols-icons/icon.png" width="32" alt="Symbols Icons" /> | **Symbols Icons** | `2.0.0` | `1011+` | Clean Symbols icon pack for files and folders in Acode. | [Source](./packages/symbols-icons) · [Store](https://acode.app/plugin/sebastianjnuwu.symbols.icons) |
-| <img src="./packages/theme-purple/icon.png" width="32" alt="Acode Purple" /> | **Acode Purple (theme)** | `1.1.8` | `280+` | Custom dark purple theme crafted for comfortable coding sessions. | [Source](./packages/theme-purple) · [Store](https://acode.app/plugin/sebastianjnuwu.theme.vscode) |
+| <img src="./packages/acode-eruda/icon.png" width="32" alt="Eruda" /> | **Eruda** | `1.0.9` | `260+` | Mobile developer console to inspect DOM, network requests, and console logs. | [Source](./packages/acode-eruda) · [Store](https://acode.app/plugin/sebastianjnuwu.acode.eruda) |
+| <img src="./packages/material-icons/icon.png" width="32" alt="Material Icons" /> | **Material Icons** | `2.0.1` | `1011+` | Minimalist Material icon pack for files and folders in Acode. | [Source](./packages/material-icons) · [Store](https://acode.app/plugin/sebastianjnuwu.material.icons) |
+| <img src="./packages/symbols-icons/icon.png" width="32" alt="Symbols Icons" /> | **Symbols Icons** | `2.0.1` | `1011+` | Clean Symbols icon pack for files and folders in Acode. | [Source](./packages/symbols-icons) · [Store](https://acode.app/plugin/sebastianjnuwu.symbols.icons) |
+| <img src="./packages/theme-purple/icon.png" width="32" alt="Acode Purple" /> | **Acode Purple (theme)** | `1.1.9` | `280+` | Custom dark purple theme crafted for comfortable coding sessions. | [Source](./packages/theme-purple) · [Store](https://acode.app/plugin/sebastianjnuwu.theme.vscode) |
 
 ---
 

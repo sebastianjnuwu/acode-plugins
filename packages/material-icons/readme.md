@@ -9,7 +9,7 @@
       <img src="https://img.shields.io/badge/License-Apache%202.0-A855F7?style=flat-square&logo=apache" alt="License" />
     </a>
     <a href="https://github.com/sebastianjnuwu/acode-plugins/blob/acode/packages/material-icons/plugin.json" target="_blank">
-      <img src="https://img.shields.io/badge/Version-v2.0.0-A855F7?style=flat-square&logo=github" alt="Version" />
+      <img src="https://img.shields.io/badge/Version-v2.0.1-A855F7?style=flat-square&logo=github" alt="Version" />
     </a>
     <img src="https://img.shields.io/badge/Acode-v1011%2B-0F172A?style=flat-square" alt="Min Acode Version" />
     <a href="https://acode.app/plugin/sebastianjnuwu.material.icons" target="_blank">

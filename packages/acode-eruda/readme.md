@@ -9,7 +9,7 @@
       <img src="https://img.shields.io/badge/License-Apache%202.0-2563EB?style=flat-square&logo=apache" alt="License" />
     </a>
     <a href="https://github.com/sebastianjnuwu/acode-plugins/blob/acode/packages/acode-eruda/plugin.json" target="_blank">
-      <img src="https://img.shields.io/badge/Version-v1.0.8-2563EB?style=flat-square&logo=github" alt="Version" />
+      <img src="https://img.shields.io/badge/Version-v1.0.9-2563EB?style=flat-square&logo=github" alt="Version" />
     </a>
     <img src="https://img.shields.io/badge/Acode-v260%2B-0F172A?style=flat-square" alt="Min Acode Version" />
     <a href="https://acode.app/plugin/sebastianjnuwu.acode.eruda" target="_blank">
