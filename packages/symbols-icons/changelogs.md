@@ -1,17 +1,19 @@
-# 📌 Change Log
+# Changelog
 
----
-## • Version 2.0.0 (2026-10-04)
+All notable changes to **Symbols Icons** are documented in this file.
 
-- Migrated to the new `fileIcons` pack API (CodeMirror / Acode 1012+). Removed the legacy Ace CSS injection.
-- Icons now load from a single data-URI stylesheet instead of dozens of individual SVG requests.
-- New Go-powered build (`npm run build` in seconds).
+## [2.0.0] - 2026-10-04
 
----
-## • Version 1.0.6 (2025-08-22)
+### Changed
 
-- Added **Change Logs** to track updates.
-- Added new keywords.
-- added icons: **angular, csv, database, vite, vercel, firebase, env, react.**
+- Migrated to the new `fileIcons` pack API (CodeMirror / Acode `1011+`) and removed legacy Ace CSS injection.
+- Consolidated icons into a single data-URI stylesheet instead of dozens of individual SVG requests.
+- Migrated build pipeline to Go (`npm run build` completes in seconds).
 
----
+## [1.0.6] - 2025-08-22
+
+### Added
+
+- Added `changelogs.md` to track plugin updates.
+- Added new plugin keywords.
+- Added new icons: `angular`, `csv`, `database`, `vite`, `vercel`, `firebase`, `env`, and `react`.

@@ -1,23 +1,23 @@
 {
-	"name": "symbols-icons",
-	"version": "2.0.0",
-	"type": "module",
-	"license": "Apache-2.0",
-	"author": "sebastianjnuwu <sebastianjnuwu@gmail.com>",
-	"scripts": {
-		"build": "cd .acode/gobuild && go run .",
-		"publish": "cd .acode/gopublish && go run .",
-		"lint": "npx @biomejs/biome lint --write",
-		"format": "npx @biomejs/biome format --write"
-	},
-	"devDependencies": {
-		"svgo": "^4.1.0"
-	},
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/sebastianjnuwu/acode-plugins"
-	},
-	"bugs": {
-		"url": "https://github.com/sebastianjnuwu/acode-plugins/issues"
-	}
+  "name": "symbols-icons",
+  "version": "2.0.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "sebastianjnuwu <sebastianjnuwu@gmail.com>",
+  "scripts": {
+    "build": "cd .acode/gobuild && go run .",
+    "publish": "cd .acode/gopublish && go run .",
+    "lint": "npx @biomejs/biome lint --write",
+    "format": "npx @biomejs/biome format --write"
+  },
+  "devDependencies": {
+    "svgo": "^4.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sebastianjnuwu/acode-plugins"
+  },
+  "bugs": {
+    "url": "https://github.com/sebastianjnuwu/acode-plugins/issues"
+  }
 }

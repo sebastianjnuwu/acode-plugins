@@ -1,8 +1,19 @@
-# Change Logs
+# Changelog
 
-## Update Version `v1.1.8`
-- Fix crash on init (`themes.apply` no longer exists).
-- New Go-powered build (`npm run build` in seconds).
+All notable changes to **Acode Purple Theme** are documented in this file.
 
-## Update Version `v1.1.7`
-- Migrate to Code Mirror
+## [1.1.8]
+
+### Changed
+
+- Migrated build pipeline to Go (`npm run build` completes in seconds).
+
+### Fixed
+
+- Fixed crash on initialization (`themes.apply` no longer exists).
+
+## [1.1.7]
+
+### Changed
+
+- Migrated to CodeMirror.

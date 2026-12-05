@@ -1,24 +1,24 @@
 {
-	"name": "acode-eruda",
-	"version": "1.0.8",
-	"type": "module",
-	"license": "Apache-2.0",
-	"author": "sebastianjnuwu <sebastianjnuwu@gmail.com>",
-	"keywords": [],
-	"scripts": {
-		"build": "cd .acode/gobuild && go run .",
-		"publish": "cd .acode/gopublish && go run .",
-		"lint": "npx @biomejs/biome lint --write",
-		"format": "npx @biomejs/biome format --write"
-	},
-	"devDependencies": {
-		"@biomejs/biome": "^2.0.0"
-	},
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/sebastianjnuwu/acode-plugins"
-	},
-	"bugs": {
-		"url": "https://github.com/sebastianjnuwu/acode-plugins/issues"
-	}
+  "name": "acode-eruda",
+  "version": "1.0.8",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "sebastianjnuwu <sebastianjnuwu@gmail.com>",
+  "keywords": [],
+  "scripts": {
+    "build": "cd .acode/gobuild && go run .",
+    "publish": "cd .acode/gopublish && go run .",
+    "lint": "npx @biomejs/biome lint --write",
+    "format": "npx @biomejs/biome format --write"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sebastianjnuwu/acode-plugins"
+  },
+  "bugs": {
+    "url": "https://github.com/sebastianjnuwu/acode-plugins/issues"
+  }
 }

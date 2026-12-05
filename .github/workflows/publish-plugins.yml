@@ -1,0 +1,89 @@
+name: Publish Acode Plugins
+
+on:
+  push:
+    branches:
+      - acode
+    paths:
+      - "packages/*/plugin.json"
+  workflow_dispatch:
+    inputs:
+      plugin:
+        description: "Plugin package to publish"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - all
+          - acode-eruda
+          - material-icons
+          - symbols-icons
+          - theme-purple
+      create_if_missing:
+        description: "Submit plugin if it does not exist on acode.app yet"
+        required: false
+        default: false
+        type: boolean
+
+jobs:
+  detect:
+    runs-on: ubuntu-latest
+    outputs:
+      packages: ${{ steps.set-matrix.outputs.packages }}
+      has_packages: ${{ steps.set-matrix.outputs.has_packages }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Detect packages to publish
+        id: set-matrix
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "${{ inputs.plugin }}" = "all" ]; then
+              PKGS='["acode-eruda","material-icons","symbols-icons","theme-purple"]'
+            else
+              PKGS="[\"${{ inputs.plugin }}\"]"
+            fi
+          else
+            CHANGED=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" -- 'packages/*/plugin.json' | awk -F/ '{print $2}' | sort -u)
+            if [ -z "$CHANGED" ]; then
+              PKGS='[]'
+            else
+              PKGS=$(echo "$CHANGED" | jq -R . | jq -s -c .)
+            fi
+          fi
+
+          echo "packages=$PKGS" >> "$GITHUB_OUTPUT"
+          if [ "$PKGS" = "[]" ]; then
+            echo "has_packages=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_packages=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  publish:
+    needs: detect
+    if: needs.detect.outputs.has_packages == 'true'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        package: ${{ fromJson(needs.detect.outputs.packages) }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-go@v7
+        with:
+          go-version: "1.23"
+
+      - name: Build ${{ matrix.package }}
+        working-directory: packages/${{ matrix.package }}/.acode/gobuild
+        run: go run .
+
+      - name: Publish ${{ matrix.package }} to Acode
+        uses: Acode-Foundation/publish-plugin@v1
+        with:
+          api-key: ${{ secrets.ACODE_API_KEY }}
+          zip: packages/${{ matrix.package }}/.acode/plugin.zip
+          create-if-missing: ${{ github.event_name == 'workflow_dispatch' && inputs.create_if_missing || false }}

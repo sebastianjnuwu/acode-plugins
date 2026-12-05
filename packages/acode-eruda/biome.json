@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/1.8.3/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "formatter": {
     "enabled": true,
     "indentStyle": "space",
@@ -12,13 +12,11 @@
       "suspicious": {
         "noExplicitAny": "off"
       },
-      "recommended": true
+      "preset": "recommended"
     }
   },
-  "organizeImports": {
-    "enabled": true
-  },
+  "assist": { "actions": { "source": { "organizeImports": "on" } } },
   "files": {
-    "ignore": ["node_modules", "src/eruda.js", "build"]
+    "includes": ["**", "!**/node_modules", "!**/src/eruda.js", "!**/build"]
   }
 }

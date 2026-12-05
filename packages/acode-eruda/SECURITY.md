@@ -7,7 +7,7 @@ This document provides guidelines on how to report security vulnerabilities in t
 If you discover a security vulnerability, please follow the guidelines below to report it securely and responsibly:
 
 1. **Do not open public issues**: Please do not submit public issues or pull requests containing details of the vulnerability. This could allow others to exploit the issue before it's fixed.
-   
+
 2. **Contact**: Send an email to **sebastianjnuwu@gmail.com** or open a private ticket in the repository to report the issue. Please provide as many details as possible, including:
    - Description of the vulnerability
    - Steps to reproduce it

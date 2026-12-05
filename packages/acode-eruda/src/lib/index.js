@@ -12,7 +12,7 @@ export class Eruda {
   }
 
   async init() {
-    settings.on('update:developerMode', this.#onUpdate);
+    settings.on("update:developerMode", this.#onUpdate);
 
     if (settings.get("developerMode")) {
       try {
@@ -55,7 +55,7 @@ export class Eruda {
         container: this.#getContainer(),
         useShadowDom: true,
         autoScale: true,
-        defaults: { displaySize: 50, theme: 'Dark' }
+        defaults: { displaySize: 50, theme: "Dark" },
       });
     } else {
       this.#loading = null;
@@ -88,16 +88,16 @@ export class Eruda {
           key: "developerMode",
           text: "Ativar Eruda",
           checkbox: !!settings.get("developerMode"),
-        }
+        },
       ],
       cb: (key, value) => {
         settings.update({ [key]: value });
-      }
+      },
     };
   }
 
   async destroy() {
-    settings.off('update:developerMode', this.#onUpdate);
+    settings.off("update:developerMode", this.#onUpdate);
     await this.toggle(false);
   }
 }

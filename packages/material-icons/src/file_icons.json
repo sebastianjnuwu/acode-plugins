@@ -1,28 +1,29 @@
-[{
-  "name": "html",
-  "file_extensions": ["htm",
-    "html",
-    "xhtml",
-    "html_vm",
-    "asp",
+[
+  {
+    "name": "html",
+    "file_extensions": [
+      "htm",
+      "html",
+      "xhtml",
+      "html_vm",
+      "asp",
       "aspx",
       "jshtm",
       "rhtml",
       "shtml",
       "volt",
-      "xht"]
-},
+      "xht"
+    ]
+  },
   {
     "name": "pug",
-    "file_name": [".pug-lintrc",
-      ".pug-lintrc.js",
-      ".pug-lintrc.json"],
-    "file_extensions": ["jade",
-      "pug"]
+    "file_name": [".pug-lintrc", ".pug-lintrc.js", ".pug-lintrc.json"],
+    "file_extensions": ["jade", "pug"]
   },
   {
     "name": "markdown",
-    "file_extensions": ["md",
+    "file_extensions": [
+      "md",
       "markdown",
       "rst",
       "copilotmd",
@@ -35,7 +36,8 @@
       "mkd",
       "mkdn",
       "ronn",
-      "workbook"]
+      "workbook"
+    ]
   },
   {
     "name": "blink",
@@ -47,8 +49,7 @@
   },
   {
     "name": "sass",
-    "file_extensions": ["scss",
-      "sass"]
+    "file_extensions": ["scss", "sass"]
   },
   {
     "name": "less",
@@ -63,27 +64,26 @@
       ".jsbeautifyrc",
       ".esformatter",
       "cdp.pid",
-      ".lintstagedrc"
-    ,
+      ".lintstagedrc",
       ".whitesource",
       "geojson",
       "har",
       "jsonld",
       "webmanifest",
-      "ts.map"],
-    "file_extensions": ["json",
+      "ts.map"
+    ],
+    "file_extensions": [
+      "json",
       "jsonc",
       "tsbuildinfo",
       "json5",
       "jsonl",
-      "ndjson"]
+      "ndjson"
+    ]
   },
   {
     "name": "jinja",
-    "file_extensions": ["jinja",
-      "jinja2",
-      "j2",
-      "jinja-html"]
+    "file_extensions": ["jinja", "jinja2", "j2", "jinja-html"]
   },
   {
     "name": "proto",
@@ -97,8 +97,7 @@
       "playwright.config.ts",
       "playwright-ct.config.js",
       "playwright-ct.config.mjs",
-      "playwright-ct.config.ts"
-    ,
+      "playwright-ct.config.ts",
       "playwright.config.cjs",
       "playwright.config.cts",
       "playwright.config.mts",
@@ -110,21 +109,21 @@
       "playwright.config.base.mts",
       "playwright-ct.config.cjs",
       "playwright-ct.config.cts",
-      "playwright-ct.config.mts"]
+      "playwright-ct.config.mts"
+    ]
   },
   {
     "name": "sublime",
-    "file_extensions": ["sublime-project",
-      "sublime-workspace"]
+    "file_extensions": ["sublime-project", "sublime-workspace"]
   },
   {
     "name": "twine",
-    "file_extensions": ["tw",
-      "twee"]
+    "file_extensions": ["tw", "twee"]
   },
   {
     "name": "yaml",
-    "file_extensions": ["yml",
+    "file_extensions": [
+      "yml",
       "yaml",
       "yml.dist",
       "yaml.dist",
@@ -134,11 +133,57 @@
       "eyml",
       "winget",
       "yaml-tmpreferences",
-      "yaml-tmtheme"]
+      "yaml-tmtheme"
+    ]
   },
   {
     "name": "xml",
-    "file_name": [".htaccess", "xmp", "ascx", "atom", "axaml", "axml", "bpmn", "csl", "csproj.user", "dita", "ditamap", "dtml", "ent", "fxml", "isml", "jmx", "launch", "menu", "opml", "owl", "proj", "publishsettings", "pubxml", "pubxml.user", "rdf", "rng", "rss", "shproj", "storyboard", "targets", "tld", "tmx", "vbproj", "vbproj.user", "wsdl", "wxi", "wxl", "wxs", "xbl", "xib", "xliff", "xoml", "xpdl", "xul"],
+    "file_name": [
+      ".htaccess",
+      "xmp",
+      "ascx",
+      "atom",
+      "axaml",
+      "axml",
+      "bpmn",
+      "csl",
+      "csproj.user",
+      "dita",
+      "ditamap",
+      "dtml",
+      "ent",
+      "fxml",
+      "isml",
+      "jmx",
+      "launch",
+      "menu",
+      "opml",
+      "owl",
+      "proj",
+      "publishsettings",
+      "pubxml",
+      "pubxml.user",
+      "rdf",
+      "rng",
+      "rss",
+      "shproj",
+      "storyboard",
+      "targets",
+      "tld",
+      "tmx",
+      "vbproj",
+      "vbproj.user",
+      "wsdl",
+      "wxi",
+      "wxl",
+      "wxs",
+      "xbl",
+      "xib",
+      "xliff",
+      "xoml",
+      "xpdl",
+      "xul"
+    ],
     "file_extensions": [
       "xml",
       "plist",
@@ -258,19 +303,11 @@
   },
   {
     "name": "javascript",
-    "file_extensions": ["esx",
-      "js",
-      "cjs",
-      "mjs",
-      "jakefile",
-      "es6",
-      "pac"]
+    "file_extensions": ["esx", "js", "cjs", "mjs", "jakefile", "es6", "pac"]
   },
   {
     "name": "typescript",
-    "file_extensions": ["ts",
-      "mts",
-      "cts"]
+    "file_extensions": ["ts", "mts", "cts"]
   },
   {
     "name": "php",
@@ -294,8 +331,7 @@
       "routes.js",
       "routes.jsx",
       "routes.ts",
-      "routes.tsx"
-    ,
+      "routes.tsx",
       "route.js",
       "route.jsx",
       "route.ts",
@@ -303,7 +339,8 @@
       "route.ts",
       "route.tsx",
       "route.js",
-      "route.jsx"],
+      "route.jsx"
+    ],
     "file_extensions": [
       "routing.ts",
       "routing.tsx",
@@ -317,43 +354,33 @@
   },
   {
     "name": "redux-action",
-    "file_name": ["action.js",
-      "actions.js",
-      "action.ts",
-      "actions.ts"],
-    "file_extensions": ["action.js",
-      "actions.js",
-      "action.ts",
-      "actions.ts"]
+    "file_name": ["action.js", "actions.js", "action.ts", "actions.ts"],
+    "file_extensions": ["action.js", "actions.js", "action.ts", "actions.ts"]
   },
   {
     "name": "redux-reducer",
-    "file_name": ["reducer.js",
+    "file_name": ["reducer.js", "reducers.js", "reducer.ts", "reducers.ts"],
+    "file_extensions": [
+      "reducer.js",
       "reducers.js",
       "reducer.ts",
-      "reducers.ts"],
-    "file_extensions": ["reducer.js",
-      "reducers.js",
-      "reducer.ts",
-      "reducers.ts"]
+      "reducers.ts"
+    ]
   },
   {
     "name": "redux-selector",
-    "file_name": ["selector.js",
+    "file_name": ["selector.js", "selectors.js", "selector.ts", "selectors.ts"],
+    "file_extensions": [
+      "selector.js",
       "selectors.js",
       "selector.ts",
-      "selectors.ts"],
-    "file_extensions": ["selector.js",
-      "selectors.js",
-      "selector.ts",
-      "selectors.ts"]
+      "selectors.ts"
+    ]
   },
   {
     "name": "redux-store",
-    "file_name": ["store.js",
-      "store.ts"],
-    "file_extensions": ["store.js",
-      "store.ts"]
+    "file_name": ["store.js", "store.ts"],
+    "file_extensions": ["store.js", "store.ts"]
   },
   {
     "name": "settings",
@@ -364,8 +391,7 @@
       ".yardopts",
       "manifest.mf",
       ".clang-format",
-      ".clang-tidy"
-    ,
+      ".clang-tidy",
       ".clang-format-ignore",
       ".conf",
       "compile_flags.txt",
@@ -374,7 +400,8 @@
       "directory",
       "mak",
       "npmrc",
-      "repo"],
+      "repo"
+    ],
     "file_extensions": [
       "ini",
       "dlc",
@@ -393,10 +420,7 @@
   },
   {
     "name": "typescript-def",
-    "file_extensions": ["d.ts",
-      "d.cts",
-      "d.mts",
-      "d.ets"]
+    "file_extensions": ["d.ts", "d.cts", "d.mts", "d.ets"]
   },
   {
     "name": "markojs",
@@ -413,13 +437,7 @@
   },
   {
     "name": "table",
-    "file_extensions": ["xlsx",
-      "xlsm",
-      "xls",
-      "csv",
-      "tsv",
-      "psv",
-      "ods"]
+    "file_extensions": ["xlsx", "xlsm", "xls", "csv", "tsv", "psv", "ods"]
   },
   {
     "name": "vscode",
@@ -445,14 +463,14 @@
       "vcxitems",
       "vcxitems.filters",
       "vcxproj",
-      "vcxproj.filters"
-    ,
+      "vcxproj.filters",
       ".vsconfig",
       "slnf",
       "slnx",
       "wixproj",
       "bas",
-      "vba"]
+      "vba"
+    ]
   },
   {
     "name": "database",
@@ -469,8 +487,7 @@
       "postgres",
       "psql",
       "db",
-      "db3"
-    ,
+      "db3",
       "plpgsql",
       "dblite",
       "dblite3",
@@ -496,7 +513,8 @@
       "ldf",
       "frm",
       "kdbx",
-      "dsql"]
+      "dsql"
+    ]
   },
   {
     "name": "kusto",
@@ -504,9 +522,7 @@
   },
   {
     "name": "csharp",
-    "file_extensions": ["cs",
-      "csx",
-      "csharp"]
+    "file_extensions": ["cs", "csx", "csharp"]
   },
   {
     "name": "qsharp",
@@ -530,8 +546,7 @@
       "rar",
       "tz",
       "txz",
-      "tgz"
-    ,
+      "tgz",
       "z",
       "lz",
       "liz",
@@ -563,7 +578,8 @@
       "ntfs",
       "hfs",
       "squashfs",
-      "apfs"]
+      "apfs"
+    ]
   },
   {
     "name": "vala",
@@ -575,20 +591,15 @@
   },
   {
     "name": "exe",
-    "file_extensions": ["exe",
-      "msi"]
+    "file_extensions": ["exe", "msi"]
   },
   {
     "name": "hex",
-    "file_extensions": ["dat",
-      "bin",
-      "hex"]
+    "file_extensions": ["dat", "bin", "hex"]
   },
   {
     "name": "java",
-    "file_extensions": ["java",
-      "jsp",
-      "jav"]
+    "file_extensions": ["java", "jsp", "jav"]
   },
   {
     "name": "jar",
@@ -600,9 +611,7 @@
   },
   {
     "name": "c",
-    "file_extensions": ["c",
-      "i",
-      "mi"]
+    "file_extensions": ["c", "i", "mi"]
   },
   {
     "name": "h",
@@ -610,7 +619,8 @@
   },
   {
     "name": "cpp",
-    "file_extensions": ["cc",
+    "file_extensions": [
+      "cc",
       "cpp",
       "cxx",
       "c++",
@@ -626,17 +636,12 @@
       "ipp",
       "ixx",
       "tpp",
-      "txx"]
+      "txx"
+    ]
   },
   {
     "name": "hpp",
-    "file_extensions": ["hh",
-      "hpp",
-      "hxx",
-      "h++",
-      "hp",
-      "tcc",
-      "inl"]
+    "file_extensions": ["hh", "hpp", "hxx", "h++", "hp", "tcc", "inl"]
   },
   {
     "name": "objective-c",
@@ -656,14 +661,21 @@
   },
   {
     "name": "go-mod",
-    "file_name": ["go.mod",
-      "go.sum",
-      "go.work",
-      "go.work.sum"]
+    "file_name": ["go.mod", "go.sum", "go.work", "go.work.sum"]
   },
   {
     "name": "python",
-    "file_extensions": ["py", "cpy", "gyp", "gypi", "ipy", "pyi", "pyt", "pyw", "rpy"]
+    "file_extensions": [
+      "py",
+      "cpy",
+      "gyp",
+      "gypi",
+      "ipy",
+      "pyi",
+      "pyt",
+      "pyw",
+      "rpy"
+    ]
   },
   {
     "name": "python-misc",
@@ -674,17 +686,16 @@
       "manifest.in",
       "pylintrc",
       ".pylintrc",
-      "pyproject.toml"
-    ,
+      "pyproject.toml",
       "py.typed",
       ".coveragerc",
       ".coverage",
       ".scrapy",
       "celerybeat-schedule",
       "celerybeat.pid",
-      "egg"],
-    "file_extensions": ["pyc",
-      "whl"]
+      "egg"
+    ],
+    "file_extensions": ["pyc", "whl"]
   },
   {
     "name": "url",
@@ -692,7 +703,8 @@
   },
   {
     "name": "console",
-    "file_name": ["commit-msg",
+    "file_name": [
+      "commit-msg",
       "pre-commit",
       "pre-push",
       "post-merge",
@@ -728,8 +740,10 @@
       "zprofile",
       "zsh-theme",
       "zshenv",
-      "zshrc"],
-    "file_extensions": ["sh",
+      "zshrc"
+    ],
+    "file_extensions": [
+      "sh",
       "ksh",
       "csh",
       "tcsh",
@@ -740,49 +754,45 @@
       "awk",
       "fish",
       "exp",
-      "nu"]
+      "nu"
+    ]
   },
   {
     "name": "powershell",
-    "file_extensions": ["ps1",
-      "psm1",
-      "psd1",
-      "ps1xml",
-      "psc1",
-      "pssc",
-      "psrc"]
+    "file_extensions": ["ps1", "psm1", "psd1", "ps1xml", "psc1", "pssc", "psrc"]
   },
   {
     "name": "gradle",
-    "file_name": ["gradle.properties",
+    "file_name": [
+      "gradle.properties",
       "gradlew",
       "gradle-wrapper.properties",
-      "gradlew.bat"],
+      "gradlew.bat"
+    ],
     "file_extensions": ["gradle"]
   },
   {
     "name": "word",
-    "file_extensions": ["doc",
-      "docx",
-      "rtf",
-      "odt"]
+    "file_extensions": ["doc", "docx", "rtf", "odt"]
   },
   {
     "name": "certificate",
     "file_name": [],
-    "file_extensions": ["cer",
-      "cert",
-      "crt"]
+    "file_extensions": ["cer", "cert", "crt"]
   },
   {
     "name": "key",
-    "file_name": [".htpasswd", "sha256sums", ".secrets", "shasum", "sha256", "sha256sum", "sha256sums", "secret"],
-    "file_extensions": ["pub",
-      "key",
-      "pem",
-      "asc",
-      "gpg",
-      "passwd"]
+    "file_name": [
+      ".htpasswd",
+      "sha256sums",
+      ".secrets",
+      "shasum",
+      "sha256",
+      "sha256sum",
+      "sha256sums",
+      "secret"
+    ],
+    "file_extensions": ["pub", "key", "pem", "asc", "gpg", "passwd"]
   },
   {
     "name": "font",
@@ -817,10 +827,36 @@
   },
   {
     "name": "ruby",
-    "file_name": [".ruby-version", "appraisals", "berksfile", "berksfile.lock", "brewfile", "capfile", "cheffile", "dangerfile", "deliverfile", "guardfile", "gymfile", "hobofile", "matchfile", "podfile", "puppetfile", "rakefile", "rantfile", "scanfile", "snapfile", "thorfile", "gemspec", "podspec", "rake", "rbi", "rbx", "rjs", "ru"],
-    "file_extensions": ["rb",
-      "erb",
-      "rbs"]
+    "file_name": [
+      ".ruby-version",
+      "appraisals",
+      "berksfile",
+      "berksfile.lock",
+      "brewfile",
+      "capfile",
+      "cheffile",
+      "dangerfile",
+      "deliverfile",
+      "guardfile",
+      "gymfile",
+      "hobofile",
+      "matchfile",
+      "podfile",
+      "puppetfile",
+      "rakefile",
+      "rantfile",
+      "scanfile",
+      "snapfile",
+      "thorfile",
+      "gemspec",
+      "podspec",
+      "rake",
+      "rbi",
+      "rbx",
+      "rjs",
+      "ru"
+    ],
+    "file_extensions": ["rb", "erb", "rbs"]
   },
   {
     "name": "gemfile",
@@ -828,21 +864,26 @@
   },
   {
     "name": "rubocop",
-    "file_name": [".rubocop.yml",
-      ".rubocop-todo.yml",
-      ".rubocop_todo.yml"]
+    "file_name": [".rubocop.yml", ".rubocop-todo.yml", ".rubocop_todo.yml"]
   },
   {
     "name": "fsharp",
-    "file_extensions": ["fs",
-      "fsx",
-      "fsi",
-      "fsproj",
-      "fsscript"]
+    "file_extensions": ["fs", "fsx", "fsi", "fsproj", "fsscript"]
   },
   {
     "name": "swift",
-    "file_extensions": ["swift", ".swift-format", ".swift-version", ".swiftformat", ".xcode-version", "xcplayground", "swiftdeps", "swiftdoc", "swiftmodule", "swiftsourceinfo"]
+    "file_extensions": [
+      "swift",
+      ".swift-format",
+      ".swift-version",
+      ".swiftformat",
+      ".xcode-version",
+      "xcplayground",
+      "swiftdeps",
+      "swiftdoc",
+      "swiftmodule",
+      "swiftsourceinfo"
+    ]
   },
   {
     "name": "arduino",
@@ -929,8 +970,7 @@
       "compose.testing.yml",
       "compose.ci.yml",
       "compose.web.yml",
-      "compose.worker.yml"
-    ,
+      "compose.worker.yml",
       "dockerfile.windows",
       "containerfile",
       "containerfile.prod",
@@ -948,7 +988,8 @@
       "containerfile.web",
       "containerfile.worker",
       "containerignore",
-      "containerfile"],
+      "containerfile"
+    ],
     "file_extensions": [
       "dockerignore",
       "dockerfile",
@@ -960,7 +1001,8 @@
   },
   {
     "name": "tex",
-    "file_extensions": ["tex",
+    "file_extensions": [
+      "tex",
       "sty",
       "dtx",
       "ltx",
@@ -970,11 +1012,13 @@
       "aux",
       "tikz",
       "synctex",
-      "synctex.gz"]
+      "synctex.gz"
+    ]
   },
   {
     "name": "powerpoint",
-    "file_extensions": ["pptx",
+    "file_extensions": [
+      "pptx",
       "ppt",
       "pptm",
       "potx",
@@ -984,7 +1028,8 @@
       "pps",
       "ppam",
       "ppa",
-      "odp"]
+      "odp"
+    ]
   },
   {
     "name": "video",
@@ -1010,24 +1055,37 @@
       "mpeg",
       "mpe",
       "mpv",
-      "m2v"
-    ,
-      "tape"]
+      "m2v",
+      "tape"
+    ]
   },
   {
     "name": "virtual",
-    "file_extensions": ["vdi",
-      "vbox",
-      "vbox-prev"]
+    "file_extensions": ["vdi", "vbox", "vbox-prev"]
   },
   {
     "name": "email",
-    "file_name": [".mailmap", "edb", "eml", "emlx", "mbox", "msg", "oft", "olm", "ost", "p7s", "pst", "rpmsg", "tnef"],
+    "file_name": [
+      ".mailmap",
+      "edb",
+      "eml",
+      "emlx",
+      "mbox",
+      "msg",
+      "oft",
+      "olm",
+      "ost",
+      "p7s",
+      "pst",
+      "rpmsg",
+      "tnef"
+    ],
     "file_extensions": ["ics"]
   },
   {
     "name": "audio",
-    "file_extensions": ["mp3",
+    "file_extensions": [
+      "mp3",
       "flac",
       "m4a",
       "wma",
@@ -1086,13 +1144,12 @@
       "wfp",
       "wpl",
       "wproj",
-      "wv"]
+      "wv"
+    ]
   },
   {
     "name": "coffee",
-    "file_extensions": ["coffee",
-      "cson",
-      "iced"]
+    "file_extensions": ["coffee", "cson", "iced"]
   },
   {
     "name": "document",
@@ -1118,13 +1175,11 @@
       "graphql.config.yaml",
       "graphql.config.yml"
     ],
-    "file_extensions": ["graphql",
-      "gql"]
+    "file_extensions": ["graphql", "gql"]
   },
   {
     "name": "rust",
-    "file_extensions": ["rs",
-      "ron"]
+    "file_extensions": ["rs", "ron"]
   },
   {
     "name": "raml",
@@ -1140,8 +1195,7 @@
   },
   {
     "name": "kotlin",
-    "file_extensions": ["kt",
-      "kts"]
+    "file_extensions": ["kt", "kts"]
   },
   {
     "name": "otne",
@@ -1165,13 +1219,13 @@
       ".git-blame-ignore",
       ".git-blame-ignore-revs",
       ".git-for-windows-updater",
-      "git-history"
-    ,
+      "git-history",
       ".keep",
       ".gitpreserve",
       "COMMIT_EDITMSG",
       "MERGE_MSG",
-      "git-rebase-todo"],
+      "git-rebase-todo"
+    ],
     "file_extensions": ["patch"]
   },
   {
@@ -1181,12 +1235,7 @@
   },
   {
     "name": "clojure",
-    "file_extensions": ["clj",
-      "cljs",
-      "cljc",
-      "cljx",
-      "clojure",
-      "edn"]
+    "file_extensions": ["clj", "cljs", "cljc", "cljx", "clojure", "edn"]
   },
   {
     "name": "groovy",
@@ -1195,8 +1244,7 @@
   {
     "name": "r",
     "file_name": [".Rhistory", "rhistory", "rprofile", "rt"],
-    "file_extensions": ["r",
-      "rmd"]
+    "file_extensions": ["r", "rmd"]
   },
   {
     "name": "dart",
@@ -1205,8 +1253,7 @@
   },
   {
     "name": "dart_generated",
-    "file_extensions": ["freezed.dart",
-      "g.dart"]
+    "file_extensions": ["freezed.dart", "g.dart"]
   },
   {
     "name": "actionscript",
@@ -1231,14 +1278,13 @@
   },
   {
     "name": "cmake",
-    "file_name": ["cmakelists.txt",
-      "cmakecache.txt",
-      "CMakePresets.json"],
+    "file_name": ["cmakelists.txt", "cmakecache.txt", "CMakePresets.json"],
     "file_extensions": ["cmake"]
   },
   {
     "name": "assembly",
-    "file_extensions": ["asm",
+    "file_extensions": [
+      "asm",
       "a51",
       "inc",
       "nasm",
@@ -1249,7 +1295,8 @@
       "aea",
       "argus",
       "mitigus",
-      "binsource"]
+      "binsource"
+    ]
   },
   {
     "name": "vue",
@@ -1257,39 +1304,33 @@
   },
   {
     "name": "semgrep",
-    "file_name": ["semgrep.yml",
-      ".semgrepignore"]
+    "file_name": ["semgrep.yml", ".semgrepignore"]
   },
   {
     "name": "vue-config",
-    "file_name": ["vue.config.js",
+    "file_name": [
+      "vue.config.js",
       "vue.config.ts",
       "vetur.config.js",
       "vetur.config.ts",
       "volar.config.js",
       "vue.config.cjs",
       "vue.config.mjs",
-      ".vuerc"]
+      ".vuerc"
+    ]
   },
   {
     "name": "vuex-store",
-    "file_name": ["store.js",
-      "store.ts"],
-    "file_extensions": ["store.js",
-      "store.ts"]
+    "file_name": ["store.js", "store.ts"],
+    "file_extensions": ["store.js", "store.ts"]
   },
   {
     "name": "nuxt",
-    "file_name": ["nuxt.config.js",
-      "nuxt.config.ts",
-      ".nuxtignore",
-      ".nuxtrc"]
+    "file_name": ["nuxt.config.js", "nuxt.config.ts", ".nuxtignore", ".nuxtrc"]
   },
   {
     "name": "ocaml",
-    "file_extensions": ["ml",
-      "mli",
-      "cmx"]
+    "file_extensions": ["ml", "mli", "cmx"]
   },
   {
     "name": "odin",
@@ -1297,9 +1338,7 @@
   },
   {
     "name": "javascript-map",
-    "file_extensions": ["js.map",
-      "mjs.map",
-      "cjs.map"]
+    "file_extensions": ["js.map", "mjs.map", "cjs.map"]
   },
   {
     "name": "css-map",
@@ -1307,25 +1346,16 @@
   },
   {
     "name": "lock",
-    "file_name": ["security.md",
-      "security.txt",
-      "security"],
+    "file_name": ["security.md", "security.txt", "security"],
     "file_extensions": ["lock"]
   },
   {
     "name": "handlebars",
-    "file_extensions": ["hbs",
-      "mustache",
-      "handlebars",
-      "hjs"]
+    "file_extensions": ["hbs", "mustache", "handlebars", "hjs"]
   },
   {
     "name": "perl",
-    "file_extensions": ["pm",
-      "raku",
-      "pod",
-      "psgi",
-      "t"]
+    "file_extensions": ["pm", "raku", "pod", "psgi", "t"]
   },
   {
     "name": "haxe",
@@ -1346,10 +1376,10 @@
       "test.mts",
       "ts.snap",
       "spec-d.ts",
-      "test-d.ts"
-    ,
+      "test-d.ts",
       "cts.snap",
-      "mts.snap"]
+      "mts.snap"
+    ]
   },
   {
     "name": "test-jsx",
@@ -1379,53 +1409,46 @@
       "test.cjs",
       "test.mjs",
       "js.snap",
-      "cy.js"
-    ,
+      "cy.js",
       "cjs.snap",
-      "mjs.snap"]
+      "mjs.snap"
+    ]
   },
   {
     "name": "angular",
-    "file_name": ["angular-cli.json",
+    "file_name": [
+      "angular-cli.json",
       ".angular-cli.json",
       "angular.json",
       "ng-package.json",
       "interceptor.ts",
-      "interceptor.js"],
-    "file_extensions": ["module.ts",
-      "module.js",
-      "ng-template"]
+      "interceptor.js"
+    ],
+    "file_extensions": ["module.ts", "module.js", "ng-template"]
   },
   {
     "name": "angular-component",
-    "file_extensions": ["component.ts",
-      "component.js"]
+    "file_extensions": ["component.ts", "component.js"]
   },
   {
     "name": "angular-guard",
-    "file_extensions": ["guard.ts",
-      "guard.js"]
+    "file_extensions": ["guard.ts", "guard.js"]
   },
   {
     "name": "angular-service",
-    "file_extensions": ["service.ts",
-      "service.js"]
+    "file_extensions": ["service.ts", "service.js"]
   },
   {
     "name": "angular-pipe",
-    "file_extensions": ["pipe.ts",
-      "pipe.js",
-      "filter.js"]
+    "file_extensions": ["pipe.ts", "pipe.js", "filter.js"]
   },
   {
     "name": "angular-directive",
-    "file_extensions": ["directive.ts",
-      "directive.js"]
+    "file_extensions": ["directive.ts", "directive.js"]
   },
   {
     "name": "angular-resolver",
-    "file_extensions": ["resolver.ts",
-      "resolver.js"]
+    "file_extensions": ["resolver.ts", "resolver.js"]
   },
   {
     "name": "puppet",
@@ -1433,11 +1456,7 @@
   },
   {
     "name": "elixir",
-    "file_extensions": ["ex",
-      "exs",
-      "eex",
-      "leex",
-      "heex"]
+    "file_extensions": ["ex", "exs", "eex", "leex", "heex"]
   },
   {
     "name": "livescript",
@@ -1461,8 +1480,7 @@
   },
   {
     "name": "purescript",
-    "file_extensions": ["pure",
-      "purs"]
+    "file_extensions": ["pure", "purs"]
   },
   {
     "name": "smarty",
@@ -1474,8 +1492,7 @@
   },
   {
     "name": "reason",
-    "file_extensions": ["re",
-      "rei"]
+    "file_extensions": ["re", "rei"]
   },
   {
     "name": "bucklescript",
@@ -1487,11 +1504,7 @@
   },
   {
     "name": "verilog",
-    "file_extensions": ["vhd",
-      "sv",
-      "svh",
-      "vhdx",
-      "vhdl"]
+    "file_extensions": ["vhd", "sv", "svh", "vhdx", "vhdl"]
   },
   {
     "name": "mathematica",
@@ -1499,13 +1512,11 @@
   },
   {
     "name": "wolframlanguage",
-    "file_extensions": ["wl",
-      "wls"]
+    "file_extensions": ["wl", "wls"]
   },
   {
     "name": "nunjucks",
-    "file_extensions": ["njk",
-      "nunjucks"]
+    "file_extensions": ["njk", "nunjucks"]
   },
   {
     "name": "robot",
@@ -1534,11 +1545,13 @@
   },
   {
     "name": "vercel",
-    "file_name": ["vercel.json",
+    "file_name": [
+      "vercel.json",
       ".vercelignore",
       "now.json",
       ".nowignore",
-      "vercel.ts"]
+      "vercel.ts"
+    ]
   },
   {
     "name": "verdaccio",
@@ -1546,35 +1559,36 @@
   },
   {
     "name": "next",
-    "file_name": ["next.config.js",
+    "file_name": [
+      "next.config.js",
       "next.config.mjs",
       "next.config.ts",
-      "next.config.mts"]
+      "next.config.mts"
+    ]
   },
   {
     "name": "remix",
-    "file_name": ["remix.config.js",
-      "remix.config.ts"]
+    "file_name": ["remix.config.js", "remix.config.ts"]
   },
   {
     "name": "terraform",
-    "file_extensions": ["tf",
+    "file_extensions": [
+      "tf",
       "tf.json",
       "tfvars",
       "tfstate",
       "tfbackend",
-      "terraformignore"]
+      "terraformignore"
+    ]
   },
   {
     "name": "laravel",
     "file_name": ["artisan"],
-    "file_extensions": ["blade.php",
-      "inky.php"]
+    "file_extensions": ["blade.php", "inky.php"]
   },
   {
     "name": "applescript",
-    "file_extensions": ["applescript",
-      "ipa"]
+    "file_extensions": ["applescript", "ipa"]
   },
   {
     "name": "cake",
@@ -1582,23 +1596,19 @@
   },
   {
     "name": "cucumber",
-    "file_extensions": ["feature",
-      "features"]
+    "file_extensions": ["feature", "features"]
   },
   {
     "name": "nim",
-    "file_extensions": ["nim",
-      "nimble"]
+    "file_extensions": ["nim", "nimble"]
   },
   {
     "name": "apiblueprint",
-    "file_extensions": ["apib",
-      "apiblueprint"]
+    "file_extensions": ["apib", "apiblueprint"]
   },
   {
     "name": "riot",
-    "file_extensions": ["riot",
-      "tag"]
+    "file_extensions": ["riot", "tag"]
   },
   {
     "name": "vfl",
@@ -1626,35 +1636,34 @@
       ".postcssrc.yaml",
       ".postcssrc.yml"
     ],
-    "file_extensions": ["pcss",
-      "sss"]
+    "file_extensions": ["pcss", "sss"]
   },
   {
     "name": "posthtml",
-    "file_name": ["posthtml.config.js",
+    "file_name": [
+      "posthtml.config.js",
       ".posthtmlrc.js",
       ".posthtmlrc",
       ".posthtmlrc.json",
-      ".posthtmlrc.yml"]
+      ".posthtmlrc.yml"
+    ]
   },
   {
     "name": "todo",
-    "file_name": ["todo.md",
-      "todos.md"],
+    "file_name": ["todo.md", "todos.md"],
     "file_extensions": ["todo"]
   },
   {
     "name": "coldfusion",
-    "file_extensions": ["cfml",
-      "cfc",
-      "lucee",
-      "cfm"]
+    "file_extensions": ["cfml", "cfc", "lucee", "cfm"]
   },
   {
     "name": "cabal",
-    "file_name": ["cabal.project",
+    "file_name": [
+      "cabal.project",
       "cabal.project.freeze",
-      "cabal.project.local"],
+      "cabal.project.local"
+    ],
     "file_extensions": ["cabal"]
   },
   {
@@ -1668,13 +1677,11 @@
   {
     "name": "http",
     "file_name": ["CNAME"],
-    "file_extensions": ["http",
-      "rest"]
+    "file_extensions": ["http", "rest"]
   },
   {
     "name": "restql",
-    "file_extensions": ["rql",
-      "restql"]
+    "file_extensions": ["rql", "restql"]
   },
   {
     "name": "kivy",
@@ -1873,31 +1880,33 @@
   },
   {
     "name": "ionic",
-    "file_name": ["ionic.config.json",
-      ".io-config.json"]
+    "file_name": ["ionic.config.json", ".io-config.json"]
   },
   {
     "name": "gulp",
-    "file_name": ["gulpfile.js",
+    "file_name": [
+      "gulpfile.js",
       "gulpfile.mjs",
       "gulpfile.ts",
       "gulpfile.cts",
       "gulpfile.mts",
       "gulpfile.babel.js",
-      "gulpfile.cjs"]
+      "gulpfile.cjs"
+    ]
   },
   {
     "name": "nodejs",
-    "file_name": ["package.json",
+    "file_name": [
+      "package.json",
       "package-lock.json",
       ".nvmrc",
       ".esmrc",
-      ".node-version"]
+      ".node-version"
+    ]
   },
   {
     "name": "npm",
-    "file_name": [".npmignore",
-      ".npmrc"]
+    "file_name": [".npmignore", ".npmrc"]
   },
   {
     "name": "yarn",
@@ -1914,9 +1923,7 @@
   {
     "name": "android",
     "file_name": ["androidmanifest.xml"],
-    "file_extensions": ["apk",
-      "smali",
-      "dex"]
+    "file_extensions": ["apk", "smali", "dex"]
   },
   {
     "name": "tune",
@@ -1945,8 +1952,7 @@
       ".env.production.local",
       ".env.staging.local",
       ".env.test.local",
-      ".env.uat"
-    ,
+      ".env.uat",
       ".env.preprod",
       ".env.prod.example",
       ".env.production.example",
@@ -1955,7 +1961,8 @@
       ".env.prod.local",
       ".env.stg.local",
       ".vars",
-      ".dev.vars"],
+      ".dev.vars"
+    ],
     "file_extensions": ["env"]
   },
   {
@@ -1985,23 +1992,24 @@
   },
   {
     "name": "blitz",
-    "file_name": ["blitz.config.js",
+    "file_name": [
+      "blitz.config.js",
       "blitz.config.ts",
-      ".blitz.config.compiled.js"]
+      ".blitz.config.compiled.js"
+    ]
   },
   {
     "name": "contributing",
-    "file_name": ["contributing.md",
+    "file_name": [
+      "contributing.md",
       "contributing.rst",
       "contributing.txt",
-      "contributing"]
+      "contributing"
+    ]
   },
   {
     "name": "readme",
-    "file_name": ["readme.md",
-      "readme.rst",
-      "readme.txt",
-      "readme"]
+    "file_name": ["readme.md", "readme.rst", "readme.txt", "readme"]
   },
   {
     "name": "changelog",
@@ -2018,17 +2026,16 @@
   },
   {
     "name": "architecture",
-    "file_name": ["architecture.md",
+    "file_name": [
+      "architecture.md",
       "architecture.rst",
       "architecture.txt",
-      "architecture"]
+      "architecture"
+    ]
   },
   {
     "name": "credits",
-    "file_name": ["credits.md",
-      "credits.rst",
-      "credits.txt",
-      "credits"]
+    "file_name": ["credits.md", "credits.rst", "credits.txt", "credits"]
   },
   {
     "name": "authors",
@@ -2069,14 +2076,11 @@
   },
   {
     "name": "svgo",
-    "file_name": ["svgo.config.js",
-      "svgo.config.cjs",
-      "svgo.config.mjs"]
+    "file_name": ["svgo.config.js", "svgo.config.cjs", "svgo.config.mjs"]
   },
   {
     "name": "appveyor",
-    "file_name": [".appveyor.yml",
-      "appveyor.yml"]
+    "file_name": [".appveyor.yml", "appveyor.yml"]
   },
   {
     "name": "travis",
@@ -2084,17 +2088,21 @@
   },
   {
     "name": "codecov",
-    "file_name": [".codecov.yml",
+    "file_name": [
+      ".codecov.yml",
       "codecov.yml",
       ".codecov.yaml",
-      "codecov.yaml"]
+      "codecov.yaml"
+    ]
   },
   {
     "name": "sonarcloud",
-    "file_name": ["sonar-project.properties",
+    "file_name": [
+      "sonar-project.properties",
       ".sonarcloud.properties",
       "sonarcloud.yaml",
-      "SonarQube.Analysis.xml"]
+      "SonarQube.Analysis.xml"
+    ]
   },
   {
     "name": "protractor",
@@ -2112,8 +2120,7 @@
   },
   {
     "name": "heroku",
-    "file_name": ["procfile",
-      "procfile.windows"]
+    "file_name": ["procfile", "procfile.windows"]
   },
   {
     "name": "editorconfig",
@@ -2125,8 +2132,7 @@
   },
   {
     "name": "bower",
-    "file_name": [".bowerrc",
-      "bower.json"]
+    "file_name": [".bowerrc", "bower.json"]
   },
   {
     "name": "eslint",
@@ -2142,16 +2148,18 @@
       ".eslintignore",
       ".eslintcache",
       "eslint.config.js",
-      "eslint.config.mjs"
-    ,
+      "eslint.config.mjs",
       ".eslintrc.base.json",
-      "eslint-options.js"]
+      "eslint-options.js"
+    ]
   },
   {
     "name": "conduct",
-    "file_name": ["code_of_conduct.md",
+    "file_name": [
+      "code_of_conduct.md",
       "code_of_conduct.txt",
-      "code_of_conduct"]
+      "code_of_conduct"
+    ]
   },
   {
     "name": "watchman",
@@ -2176,27 +2184,30 @@
   },
   {
     "name": "mocha",
-    "file_name": ["mocha.opts",
+    "file_name": [
+      "mocha.opts",
       ".mocharc.yml",
       ".mocharc.yaml",
       ".mocharc.js",
       ".mocharc.json",
       ".mocharc.jsonc",
-      ".mocharc.cjs"]
+      ".mocharc.cjs"
+    ]
   },
   {
     "name": "jenkins",
     "file_name": ["jenkinsfile"],
-    "file_extensions": ["jenkinsfile",
-      "jenkins"]
+    "file_extensions": ["jenkinsfile", "jenkins"]
   },
   {
     "name": "firebase",
-    "file_name": ["firebase.json",
+    "file_name": [
+      "firebase.json",
       ".firebaserc",
       "firestore.rules",
       "firestore.indexes.json",
-      "firebase.config.js"]
+      "firebase.config.js"
+    ]
   },
   {
     "name": "figma",
@@ -2234,8 +2245,7 @@
   },
   {
     "name": "hardhat",
-    "file_name": ["hardhat.config.js",
-      "hardhat.config.ts"]
+    "file_name": ["hardhat.config.js", "hardhat.config.ts"]
   },
   {
     "name": "stylelint",
@@ -2274,11 +2284,13 @@
   },
   {
     "name": "renovate",
-    "file_name": [".renovaterc",
+    "file_name": [
+      ".renovaterc",
       ".renovaterc.json",
       "renovate-config.json",
       "renovate.json",
-      "renovate.json5"]
+      "renovate.json5"
+    ]
   },
   {
     "name": "apollo",
@@ -2286,13 +2298,11 @@
   },
   {
     "name": "nodemon",
-    "file_name": ["nodemon.json",
-      "nodemon-debug.json"]
+    "file_name": ["nodemon.json", "nodemon-debug.json"]
   },
   {
     "name": "ngrx-reducer",
-    "file_extensions": ["reducer.ts",
-      "rootReducer.ts"]
+    "file_extensions": ["reducer.ts", "rootReducer.ts"]
   },
   {
     "name": "ngrx-state",
@@ -2320,13 +2330,11 @@
   },
   {
     "name": "browserlist",
-    "file_name": ["browserslist",
-      ".browserslistrc"]
+    "file_name": ["browserslist", ".browserslistrc"]
   },
   {
     "name": "crystal",
-    "file_extensions": ["cr",
-      "ecr"]
+    "file_extensions": ["cr", "ecr"]
   },
   {
     "name": "snyk",
@@ -2339,8 +2347,7 @@
   },
   {
     "name": "cuda",
-    "file_extensions": ["cu",
-      "cuh"]
+    "file_extensions": ["cu", "cuh"]
   },
   {
     "name": "log",
@@ -2348,9 +2355,7 @@
   },
   {
     "name": "dotjs",
-    "file_extensions": ["def",
-      "dot",
-      "jst"]
+    "file_extensions": ["def", "dot", "jst"]
   },
   {
     "name": "ejs",
@@ -2396,10 +2401,10 @@
       "gruntfile.coffee",
       "gruntfile.babel.js",
       "gruntfile.babel.ts",
-      "gruntfile.babel.coffee"
-    ,
+      "gruntfile.babel.coffee",
       "gruntfile.cjs",
-      "gruntfile.cts"]
+      "gruntfile.cts"
+    ]
   },
   {
     "name": "jest",
@@ -2439,12 +2444,12 @@
       "jest-preset.json",
       "jest-preset.js",
       "jest-preset.cjs",
-      "jest-preset.mjs"
-    ,
+      "jest-preset.mjs",
       "jest.preset.js",
       "jest.preset.mjs",
       "jest.preset.cjs",
-      "jest.preset.json"]
+      "jest.preset.json"
+    ]
   },
   {
     "name": "processing",
@@ -2463,9 +2468,9 @@
       "story.ts",
       "story.tsx",
       "stories.svelte",
-      "story.mdx"
-    ,
-      "stories.vue"]
+      "story.mdx",
+      "stories.vue"
+    ]
   },
   {
     "name": "wepy",
@@ -2473,8 +2478,7 @@
   },
   {
     "name": "fastlane",
-    "file_name": ["fastfile",
-      "appfile"]
+    "file_name": ["fastfile", "appfile"]
   },
   {
     "name": "hcl",
@@ -2490,8 +2494,7 @@
   },
   {
     "name": "wallaby",
-    "file_name": ["wallaby.js",
-      "wallaby.conf.js"]
+    "file_name": ["wallaby.js", "wallaby.conf.js"]
   },
   {
     "name": "django",
@@ -2499,8 +2502,7 @@
   },
   {
     "name": "stencil",
-    "file_name": ["stencil.config.js",
-      "stencil.config.ts"]
+    "file_name": ["stencil.config.js", "stencil.config.ts"]
   },
   {
     "name": "red",
@@ -2508,28 +2510,20 @@
   },
   {
     "name": "makefile",
-    "file_name": ["makefile",
-      "gnumakefile",
-      "kbuild"],
+    "file_name": ["makefile", "gnumakefile", "kbuild"],
     "file_extensions": ["mk"]
   },
   {
     "name": "foxpro",
-    "file_extensions": ["fxp",
-      "prg"]
+    "file_extensions": ["fxp", "prg"]
   },
   {
     "name": "i18n",
-    "file_extensions": ["pot",
-      "po",
-      "mo",
-      "lang",
-      "xlf"]
+    "file_extensions": ["pot", "po", "mo", "lang", "xlf"]
   },
   {
     "name": "webassembly",
-    "file_extensions": ["wat",
-      "wasm"]
+    "file_extensions": ["wat", "wasm"]
   },
   {
     "name": "semantic-release",
@@ -2545,8 +2539,7 @@
   },
   {
     "name": "bitbucket",
-    "file_name": ["bitbucket-pipelines.yaml",
-      "bitbucket-pipelines.yml"]
+    "file_name": ["bitbucket-pipelines.yaml", "bitbucket-pipelines.yml"]
   },
   {
     "name": "jupyter",
@@ -2566,8 +2559,7 @@
   },
   {
     "name": "ballerina",
-    "file_extensions": ["bal",
-      "balx"]
+    "file_extensions": ["bal", "balx"]
   },
   {
     "name": "racket",
@@ -2575,11 +2567,8 @@
   },
   {
     "name": "bazel",
-    "file_name": [".bazelignore",
-      ".bazelrc",
-      ".bazelversion"],
-    "file_extensions": ["bzl",
-      "bazel"]
+    "file_name": [".bazelignore", ".bazelrc", ".bazelversion"],
+    "file_extensions": ["bzl", "bazel"]
   },
   {
     "name": "mint",
@@ -2587,9 +2576,7 @@
   },
   {
     "name": "velocity",
-    "file_extensions": ["vm",
-      "fhtml",
-      "vtl"]
+    "file_extensions": ["vm", "fhtml", "vtl"]
   },
   {
     "name": "godot",
@@ -2597,28 +2584,29 @@
   },
   {
     "name": "godot-assets",
-    "file_name": [".gdignore",
-      "._sc_",
-      "_sc_"],
-    "file_extensions": ["godot",
+    "file_name": [".gdignore", "._sc_", "_sc_"],
+    "file_extensions": [
+      "godot",
       "tres",
       "tscn",
       "gdns",
       "gdnlib",
       "gdshader",
       "gdshaderinc",
-      "gdextension"]
+      "gdextension"
+    ]
   },
   {
     "name": "azure-pipelines",
-    "file_name": ["azure-pipelines.yml",
+    "file_name": [
+      "azure-pipelines.yml",
       "azure-pipelines.yaml",
       "azure-pipelines-main.yml",
       "azure-pipelines-main.yaml",
       "azure-pipelines-main.yml",
-      "azure-pipelines-main.yaml"],
-    "file_extensions": ["azure-pipelines.yml",
-      "azure-pipelines.yaml"]
+      "azure-pipelines-main.yaml"
+    ],
+    "file_extensions": ["azure-pipelines.yml", "azure-pipelines.yaml"]
   },
   {
     "name": "azure",
@@ -2636,9 +2624,7 @@
   },
   {
     "name": "razor",
-    "file_extensions": ["cshtml",
-      "vbhtml",
-      "razor"]
+    "file_extensions": ["cshtml", "vbhtml", "razor"]
   },
   {
     "name": "abc",
@@ -2646,19 +2632,19 @@
   },
   {
     "name": "asciidoc",
-    "file_extensions": ["ad",
-      "adoc",
-      "asciidoc"]
+    "file_extensions": ["ad", "adoc", "asciidoc"]
   },
   {
     "name": "istanbul",
-    "file_name": [".nycrc",
+    "file_name": [
+      ".nycrc",
       ".nycrc.json",
       ".nycrc.yaml",
       ".nycrc.yml",
       "nyc.config.js",
       "nyc.config.cjs",
-      ".istanbul.yml"]
+      ".istanbul.yml"
+    ]
   },
   {
     "name": "edge",
@@ -2666,15 +2652,11 @@
   },
   {
     "name": "scheme",
-    "file_extensions": ["ss",
-      "scm"]
+    "file_extensions": ["ss", "scm"]
   },
   {
     "name": "lisp",
-    "file_extensions": ["lisp",
-      "lsp",
-      "cl",
-      "fast"]
+    "file_extensions": ["lisp", "lsp", "cl", "fast"]
   },
   {
     "name": "tailwindcss",
@@ -2684,10 +2666,10 @@
       "tailwind.config.js",
       "tailwind.config.cjs",
       "tailwind.config.ts",
-      "tailwind.config.cts"
-    ,
+      "tailwind.config.cts",
       "tailwind.config.mjs",
-      "tailwind.config.mts"]
+      "tailwind.config.mts"
+    ]
   },
   {
     "name": "3d",
@@ -2747,15 +2729,11 @@
   },
   {
     "name": "buildkite",
-    "file_name": ["buildkite.yml",
-      "buildkite.yaml"]
+    "file_name": ["buildkite.yml", "buildkite.yaml"]
   },
   {
     "name": "netlify",
-    "file_name": ["netlify.json",
-      "netlify.yml",
-      "netlify.yaml",
-      "netlify.toml"]
+    "file_name": ["netlify.json", "netlify.yml", "netlify.yaml", "netlify.toml"]
   },
   {
     "name": "svg",
@@ -2763,76 +2741,66 @@
   },
   {
     "name": "svelte",
-    "file_name": ["svelte.config.js",
+    "file_name": [
+      "svelte.config.js",
       "svelte.config.cjs",
       "svelte.js",
-      "svelte.ts"],
+      "svelte.ts"
+    ],
     "file_extensions": ["svelte"]
   },
   {
     "name": "vim",
-    "file_extensions": ["vimrc",
-      "gvimrc",
-      "exrc",
-      "vim",
-      "viminfo"]
+    "file_extensions": ["vimrc", "gvimrc", "exrc", "vim", "viminfo"]
   },
   {
     "name": "nest",
-    "file_name": ["nest-cli.json",
+    "file_name": [
+      "nest-cli.json",
       ".nest-cli.json",
       "nestconfig.json",
-      ".nestconfig.json"]
+      ".nestconfig.json"
+    ]
   },
   {
     "name": "nest-controller",
-    "file_extensions": ["controller.ts",
-      "controller.js"]
+    "file_extensions": ["controller.ts", "controller.js"]
   },
   {
     "name": "nest-middleware",
-    "file_extensions": ["middleware.ts",
-      "middleware.js"]
+    "file_extensions": ["middleware.ts", "middleware.js"]
   },
   {
     "name": "nest-module",
-    "file_extensions": ["module.ts",
-      "module.js"]
+    "file_extensions": ["module.ts", "module.js"]
   },
   {
     "name": "nest-service",
-    "file_extensions": ["service.ts",
-      "service.js"]
+    "file_extensions": ["service.ts", "service.js"]
   },
   {
     "name": "nest-decorator",
-    "file_extensions": ["decorator.ts",
-      "decorator.js"]
+    "file_extensions": ["decorator.ts", "decorator.js"]
   },
   {
     "name": "nest-pipe",
-    "file_extensions": ["pipe.ts",
-      "pipe.js"]
+    "file_extensions": ["pipe.ts", "pipe.js"]
   },
   {
     "name": "nest-filter",
-    "file_extensions": ["filter.ts",
-      "filter.js"]
+    "file_extensions": ["filter.ts", "filter.js"]
   },
   {
     "name": "nest-gateway",
-    "file_extensions": ["gateway.ts",
-      "gateway.js"]
+    "file_extensions": ["gateway.ts", "gateway.js"]
   },
   {
     "name": "nest-guard",
-    "file_extensions": ["guard.ts",
-      "guard.js"]
+    "file_extensions": ["guard.ts", "guard.js"]
   },
   {
     "name": "nest-resolver",
-    "file_extensions": ["resolver.ts",
-      "resolver.js"]
+    "file_extensions": ["resolver.ts", "resolver.js"]
   },
   {
     "name": "moonscript",
@@ -2876,12 +2844,7 @@
   },
   {
     "name": "fortran",
-    "file_extensions": ["f",
-      "f77",
-      "f90",
-      "f95",
-      "f03",
-      "f08"]
+    "file_extensions": ["f", "f77", "f90", "f95", "f03", "f08"]
   },
   {
     "name": "tcl",
@@ -2893,18 +2856,18 @@
   },
   {
     "name": "prolog",
-    "file_extensions": ["p",
-      "pro",
-      "pl"]
+    "file_extensions": ["p", "pro", "pl"]
   },
   {
     "name": "husky",
-    "file_name": [".huskyrc",
+    "file_name": [
+      ".huskyrc",
       "husky.config.js",
       ".huskyrc.json",
       ".huskyrc.js",
       ".huskyrc.yaml",
-      ".huskyrc.yml"]
+      ".huskyrc.yml"
+    ]
   },
   {
     "name": "coconut",
@@ -2916,8 +2879,7 @@
   },
   {
     "name": "capacitor",
-    "file_name": ["capacitor.config.json",
-      "capacitor.config.ts"]
+    "file_name": ["capacitor.config.json", "capacitor.config.ts"]
   },
   {
     "name": "sketch",
@@ -2925,33 +2887,23 @@
   },
   {
     "name": "pawn",
-    "file_extensions": ["pwn",
-      "amx"]
+    "file_extensions": ["pwn", "amx"]
   },
   {
     "name": "adonis",
-    "file_name": [".adonisrc.json",
-      "ace"]
+    "file_name": [".adonisrc.json", "ace"]
   },
   {
     "name": "forth",
-    "file_extensions": ["4th",
-      "fth",
-      "frt"]
+    "file_extensions": ["4th", "fth", "frt"]
   },
   {
     "name": "uml",
-    "file_extensions": ["iuml",
-      "pu",
-      "puml",
-      "plantuml",
-      "wsd"]
+    "file_extensions": ["iuml", "pu", "puml", "plantuml", "wsd"]
   },
   {
     "name": "meson",
-    "file_name": ["meson.build",
-      "meson_options.txt",
-      "meson.options"],
+    "file_name": ["meson.build", "meson_options.txt", "meson.options"],
     "file_extensions": ["wrap"]
   },
   {
@@ -2979,12 +2931,12 @@
   },
   {
     "name": "dhall",
-    "file_extensions": ["dhall",
-      "dhallb"]
+    "file_extensions": ["dhall", "dhallb"]
   },
   {
     "name": "sml",
-    "file_extensions": ["sml",
+    "file_extensions": [
+      "sml",
       "mlton",
       "mlb",
       "sig",
@@ -2992,7 +2944,8 @@
       "cm",
       "lex",
       "use",
-      "grm"]
+      "grm"
+    ]
   },
   {
     "name": "nrwl",
@@ -3004,10 +2957,12 @@
   },
   {
     "name": "dune",
-    "file_name": ["dune",
+    "file_name": [
+      "dune",
       "dune-project",
       "dune-workspace",
-      "dune-workspace.dev"]
+      "dune-workspace.dev"
+    ]
   },
   {
     "name": "imba",
@@ -3015,8 +2970,7 @@
   },
   {
     "name": "drawio",
-    "file_extensions": ["drawio",
-      "dio"]
+    "file_extensions": ["drawio", "dio"]
   },
   {
     "name": "pascal",
@@ -3028,28 +2982,22 @@
   },
   {
     "name": "roadmap",
-    "file_name": ["roadmap.md",
+    "file_name": [
+      "roadmap.md",
       "roadmap.txt",
       "timeline.md",
       "timeline.txt",
       "milestones.md",
-      "milestones.txt"]
+      "milestones.txt"
+    ]
   },
   {
     "name": "sas",
-    "file_extensions": ["sas",
-      "sas7bdat",
-      "sashdat",
-      "astore",
-      "ast",
-      "sast"]
+    "file_extensions": ["sas", "sas7bdat", "sashdat", "astore", "ast", "sast"]
   },
   {
     "name": "nuget",
-    "file_name": ["nuget.config",
-      ".nuspec",
-      "nuget.exe",
-      "nuspec"],
+    "file_name": ["nuget.config", ".nuspec", "nuget.exe", "nuspec"],
     "file_extensions": ["nupkg"]
   },
   {
@@ -3066,8 +3014,7 @@
       ".stryker.conf.json",
       ".stryker.conf.js",
       ".stryker.conf.cjs",
-      ".stryker.conf.mjs"
-    ,
+      ".stryker.conf.mjs",
       "stryker.config.json",
       "stryker.config.js",
       "stryker.config.mjs",
@@ -3075,7 +3022,8 @@
       ".stryker.config.json",
       ".stryker.config.js",
       ".stryker.config.mjs",
-      ".stryker.config.cjs"]
+      ".stryker.config.cjs"
+    ]
   },
   {
     "name": "denizenscript",
@@ -3083,9 +3031,7 @@
   },
   {
     "name": "modernizr",
-    "file_name": [".modernizrrc",
-      ".modernizrrc.js",
-      ".modernizrrc.json"]
+    "file_name": [".modernizrrc", ".modernizrrc.js", ".modernizrrc.json"]
   },
   {
     "name": "slug",
@@ -3097,20 +3043,16 @@
   },
   {
     "name": "stitches",
-    "file_name": ["stitches.config.js",
-      "stitches.config.ts"]
+    "file_name": ["stitches.config.js", "stitches.config.ts"]
   },
   {
     "name": "nginx",
     "file_name": ["nginx.conf", "nginxconf"],
-    "file_extensions": ["nginx",
-      "nginxconfig"]
+    "file_extensions": ["nginx", "nginxconfig"]
   },
   {
     "name": "minecraft",
-    "file_name": [".mcattributes",
-      ".mcdefinitions",
-      ".mcignore"],
+    "file_name": [".mcattributes", ".mcdefinitions", ".mcignore"],
     "file_extensions": [
       "mcfunction",
       "mcmeta",
@@ -3155,8 +3097,7 @@
   },
   {
     "name": "brainfuck",
-    "file_extensions": ["b",
-      "bf"]
+    "file_extensions": ["b", "bf"]
   },
   {
     "name": "bicep",
@@ -3164,8 +3105,7 @@
   },
   {
     "name": "cobol",
-    "file_extensions": ["cob",
-      "cbl"]
+    "file_extensions": ["cob", "cbl"]
   },
   {
     "name": "grain",
@@ -3177,21 +3117,21 @@
   },
   {
     "name": "idris",
-    "file_extensions": ["idr",
-      "ibc"]
+    "file_extensions": ["idr", "ibc"]
   },
   {
     "name": "quasar",
-    "file_name": ["quasar.conf.js",
+    "file_name": [
+      "quasar.conf.js",
       "quasar.config.js",
       "quasar.conf.ts",
       "quasar.config.ts",
-      "quasar.config.cjs"]
+      "quasar.config.cjs"
+    ]
   },
   {
     "name": "dependabot",
-    "file_name": ["dependabot.yml",
-      "dependabot.yaml"]
+    "file_name": ["dependabot.yml", "dependabot.yaml"]
   },
   {
     "name": "pipeline",
@@ -3240,12 +3180,19 @@
   },
   {
     "name": "textlint",
-    "file_name": [".textlintrc", ".textlintrc.js", ".textlintrc.cjs", ".textlintrc.json", ".textlintrc.yml", ".textlintrc.yaml", ".textlintignore"]
+    "file_name": [
+      ".textlintrc",
+      ".textlintrc.js",
+      ".textlintrc.cjs",
+      ".textlintrc.json",
+      ".textlintrc.yml",
+      ".textlintrc.yaml",
+      ".textlintignore"
+    ]
   },
   {
     "name": "scala",
-    "file_extensions": ["scala",
-      "sc"]
+    "file_extensions": ["scala", "sc"]
   },
   {
     "name": "lilypond",
@@ -3253,19 +3200,16 @@
   },
   {
     "name": "vlang",
-    "file_name": ["vpkg.json",
-      "v.mod"],
+    "file_name": ["vpkg.json", "v.mod"],
     "file_extensions": ["v"]
   },
   {
     "name": "chess",
-    "file_extensions": ["pgn",
-      "fen"]
+    "file_extensions": ["pgn", "fen"]
   },
   {
     "name": "gemini",
-    "file_extensions": ["gmi",
-      "gemini"]
+    "file_extensions": ["gmi", "gemini"]
   },
   {
     "name": "sentry",
@@ -3323,13 +3267,13 @@
       "tsconfig.doc.json",
       "tsconfig.paths.json",
       "tsconfig.main.json",
-      "tsconfig.renderer.json"
-    ,
+      "tsconfig.renderer.json",
       "tsconfig.server.json",
       "tsconfig.client.json",
       "tsconfig.declaration.json",
       "tsconfig.dev.json",
-      "tsconfig.prod.json"],
+      "tsconfig.prod.json"
+    ],
     "file_extensions": ["tsconfig.json"]
   },
   {
@@ -3339,9 +3283,9 @@
       "tauri.config.json",
       "tauri.linux.conf.json",
       "tauri.windows.conf.json",
-      "tauri.macos.conf.json"
-    ,
-      ".taurignore"],
+      "tauri.macos.conf.json",
+      ".taurignore"
+    ],
     "file_extensions": ["tauri"]
   },
   {
@@ -3351,36 +3295,29 @@
   },
   {
     "name": "maven",
-    "file_name": ["maven.config",
-      "jvm.config",
-      "pom.xml"]
+    "file_name": ["maven.config", "jvm.config", "pom.xml"]
   },
   {
     "name": "ada",
-    "file_extensions": ["ada",
-      "adb",
-      "ads",
-      "ali"]
+    "file_extensions": ["ada", "adb", "ads", "ali"]
   },
   {
     "name": "serverless",
-    "file_name": ["serverless.yml",
+    "file_name": [
+      "serverless.yml",
       "serverless.yaml",
       "serverless.json",
       "serverless.js",
-      "serverless.ts"]
+      "serverless.ts"
+    ]
   },
   {
     "name": "supabase",
-    "file_name": ["supabase.js",
-      "supabase.py",
-      "supabase.ts"]
+    "file_name": ["supabase.js", "supabase.py", "supabase.ts"]
   },
   {
     "name": "ember",
-    "file_name": [".ember-cli",
-      ".ember-cli.js",
-      "ember-cli-builds.js"]
+    "file_name": [".ember-cli", ".ember-cli.js", "ember-cli-builds.js"]
   },
   {
     "name": "horusec",
@@ -3393,8 +3330,7 @@
   },
   {
     "name": "coala",
-    "file_extensions": ["coarc",
-      "coafile"]
+    "file_extensions": ["coarc", "coafile"]
   },
   {
     "name": "parcel",
@@ -3402,9 +3338,7 @@
   },
   {
     "name": "dinophp",
-    "file_extensions": ["bubble",
-      "html.bubble",
-      "php.bubble"]
+    "file_extensions": ["bubble", "html.bubble", "php.bubble"]
   },
   {
     "name": "teal",
@@ -3456,8 +3390,7 @@
       "geom.hlsl",
       "comp.hlsl",
       "tess.hlsl",
-      "wgsl"
-    ,
+      "wgsl",
       "rgen",
       "rint",
       "rahit",
@@ -3478,7 +3411,8 @@
       "fxh",
       "hlsli",
       "psh",
-      "vsh"]
+      "vsh"
+    ]
   },
   {
     "name": "lighthouse",
@@ -3490,19 +3424,21 @@
       ".lighthouserc.yml",
       "lighthouserc.yml",
       ".lighthouserc.yaml",
-      "lighthouserc.yaml"
-    ,
+      "lighthouserc.yaml",
       ".lighthouserc.cjs",
-      "lighthouserc.cjs"]
+      "lighthouserc.cjs"
+    ]
   },
   {
     "name": "svgr",
-    "file_name": [".svgrrc",
+    "file_name": [
+      ".svgrrc",
       "svgr.config.js",
       ".svgrrc.js",
       ".svgrrc.yaml",
       ".svgrrc.yml",
-      ".svgrrc.json"]
+      ".svgrrc.json"
+    ]
   },
   {
     "name": "rome",
@@ -3525,16 +3461,11 @@
   },
   {
     "name": "ndst",
-    "file_extensions": ["ndst.yml",
-      "ndst.yaml",
-      "ndst.json"]
+    "file_extensions": ["ndst.yml", "ndst.yaml", "ndst.json"]
   },
   {
     "name": "plop",
-    "file_name": ["plopfile.js",
-      "plopfile.cjs",
-      "plopfile.mjs",
-      "plopfile.ts"]
+    "file_name": ["plopfile.js", "plopfile.cjs", "plopfile.mjs", "plopfile.ts"]
   },
   {
     "name": "tobi",
@@ -3551,23 +3482,21 @@
   },
   {
     "name": "pnpm",
-    "file_name": ["pnpm-lock.yaml",
-      "pnpm-workspace.yaml",
-      ".pnpmfile.cjs"]
+    "file_name": ["pnpm-lock.yaml", "pnpm-workspace.yaml", ".pnpmfile.cjs"]
   },
   {
     "name": "gridsome",
-    "file_name": ["gridsome.config.js",
-      "gridsome.server.js"]
+    "file_name": ["gridsome.config.js", "gridsome.server.js"]
   },
   {
     "name": "steadybit",
-    "file_name": [".steadybit.yml",
+    "file_name": [
+      ".steadybit.yml",
       "steadybit.yml",
       ".steadybit.yaml",
-      "steadybit.yaml"],
-    "file_extensions": ["steadybit.yml",
-      "steadybit.yaml"]
+      "steadybit.yaml"
+    ],
+    "file_extensions": ["steadybit.yml", "steadybit.yaml"]
   },
   {
     "name": "tree",
@@ -3624,10 +3553,7 @@
   },
   {
     "name": "gamemaker",
-    "file_extensions": ["gml",
-      "yy",
-      "yyp",
-      "yyz"]
+    "file_extensions": ["gml", "yy", "yyp", "yyz"]
   },
   {
     "name": "tldraw",
@@ -3635,19 +3561,19 @@
   },
   {
     "name": "mercurial",
-    "file_name": [".hg",
+    "file_name": [
+      ".hg",
       ".hgignore",
       ".hgflow",
       ".hgrc",
       "hgrc",
       "mercurial.ini",
-      ".hgtags"]
+      ".hgtags"
+    ]
   },
   {
     "name": "deno",
-    "file_name": ["deno.json",
-      "deno.jsonc",
-      "deno.lock"]
+    "file_name": ["deno.json", "deno.jsonc", "deno.lock"]
   },
   {
     "name": "plastic",
@@ -3686,13 +3612,11 @@
   },
   {
     "name": "mermaid",
-    "file_extensions": ["mmd",
-      "mermaid"]
+    "file_extensions": ["mmd", "mermaid"]
   },
   {
     "name": "mojo",
-    "file_extensions": ["mojo",
-      "🔥"]
+    "file_extensions": ["mojo", "🔥"]
   },
   {
     "name": "abap",
@@ -3820,7 +3744,8 @@
   },
   {
     "name": "commitizen",
-    "file_name": [".czrc",
+    "file_name": [
+      ".czrc",
       ".cz.json",
       ".cz.toml",
       ".cz.yaml",
@@ -3828,7 +3753,8 @@
       "cz.json",
       "cz.toml",
       "cz.yaml",
-      "cz.yml"]
+      "cz.yml"
+    ]
   },
   {
     "name": "concourse",
@@ -3848,12 +3774,14 @@
   },
   {
     "name": "cursor",
-    "file_name": [".cursorignore",
+    "file_name": [
+      ".cursorignore",
       ".cursorindexingignore",
       ".cursorrules",
       ".cursor",
       ".cursor.json",
-      ".cursorrc"]
+      ".cursorrc"
+    ]
   },
   {
     "name": "deepsource",
@@ -3877,7 +3805,8 @@
   },
   {
     "name": "drizzle",
-    "file_name": ["drizzle.config.ts",
+    "file_name": [
+      "drizzle.config.ts",
       "drizzle.config.dev.ts",
       "drizzle.config.prod.ts",
       "drizzle.config.js",
@@ -3885,7 +3814,8 @@
       "drizzle.config.prod.js",
       "drizzle.config.json",
       "drizzle.config.dev.json",
-      "drizzle.config.prod.json"]
+      "drizzle.config.prod.json"
+    ]
   },
   {
     "name": "duc",
@@ -3898,8 +3828,18 @@
   },
   {
     "name": "excalidraw",
-    "file_name": ["excalidraw", "excalidraw.json", "excalidraw.svg", "excalidraw.png"],
-    "file_extensions": ["excalidraw", "excalidraw.json", "excalidraw.svg", "excalidraw.png"]
+    "file_name": [
+      "excalidraw",
+      "excalidraw.json",
+      "excalidraw.svg",
+      "excalidraw.png"
+    ],
+    "file_extensions": [
+      "excalidraw",
+      "excalidraw.json",
+      "excalidraw.svg",
+      "excalidraw.png"
+    ]
   },
   {
     "name": "expo",
@@ -3911,11 +3851,13 @@
   },
   {
     "name": "garden",
-    "file_name": ["garden.yml",
+    "file_name": [
+      "garden.yml",
       "garden.yaml",
       "project.garden.yml",
       "project.garden.yaml",
-      ".gardenignore"],
+      ".gardenignore"
+    ],
     "file_extensions": ["garden.yml", "garden.yaml"]
   },
   {
@@ -3989,25 +3931,36 @@
   },
   {
     "name": "keystatic",
-    "file_name": ["keystatic.config.tsx",
+    "file_name": [
+      "keystatic.config.tsx",
       "keystatic.config.ts",
       "keystatic.config.jsx",
-      "keystatic.config.js"]
+      "keystatic.config.js"
+    ]
   },
   {
     "name": "knip",
-    "file_name": ["knip.json",
+    "file_name": [
+      "knip.json",
       "knip.jsonc",
       ".knip.json",
       ".knip.jsonc",
       "knip.ts",
       "knip.js",
       "knip.config.ts",
-      "knip.config.js"]
+      "knip.config.js"
+    ]
   },
   {
     "name": "kubernetes",
-    "file_name": ["k8s.yml", "k8s.yaml", "kubernetes.yml", "kubernetes.yaml", ".k8s.yml", ".k8s.yaml"]
+    "file_name": [
+      "k8s.yml",
+      "k8s.yaml",
+      "kubernetes.yml",
+      "kubernetes.yaml",
+      ".k8s.yml",
+      ".k8s.yaml"
+    ]
   },
   {
     "name": "label",
@@ -4023,7 +3976,8 @@
   },
   {
     "name": "lefthook",
-    "file_name": [".lefthook-local.json",
+    "file_name": [
+      ".lefthook-local.json",
       ".lefthook-local.toml",
       ".lefthook-local.yaml",
       ".lefthook-local.yml",
@@ -4040,7 +3994,8 @@
       "lefthook.toml",
       "lefthook.yaml",
       "lefthook.yml",
-      "lefthookrc"]
+      "lefthookrc"
+    ]
   },
   {
     "name": "liara",
@@ -4048,7 +4003,8 @@
   },
   {
     "name": "lintstaged",
-    "file_name": [".lintstagedrc.json",
+    "file_name": [
+      ".lintstagedrc.json",
       ".lintstagedrc.yaml",
       ".lintstagedrc.yml",
       ".lintstagedrc.mjs",
@@ -4057,7 +4013,8 @@
       "lint-staged.config.mjs",
       "lint-staged.config.cjs",
       "lint-staged.config.js",
-      ".lintstagedrc.js"]
+      ".lintstagedrc.js"
+    ]
   },
   {
     "name": "lottie",
@@ -4082,7 +4039,8 @@
   },
   {
     "name": "markdownlint",
-    "file_name": [".markdownlint.json",
+    "file_name": [
+      ".markdownlint.json",
       ".markdownlint.jsonc",
       ".markdownlint.yaml",
       ".markdownlint.yml",
@@ -4090,17 +4048,20 @@
       ".markdownlint-cli2.yaml",
       ".markdownlint-cli2.cjs",
       ".markdownlint-cli2.mjs",
-      ".markdownlintignore"]
+      ".markdownlintignore"
+    ]
   },
   {
     "name": "metro",
-    "file_name": ["metro.config.js",
+    "file_name": [
+      "metro.config.js",
       "metro.config.cjs",
       "metro.config.mjs",
       "metro.config.json",
       "metro.config.ts",
       "metro.config.cts",
-      "metro.config.mts"]
+      "metro.config.mts"
+    ]
   },
   {
     "name": "minecraft-fabric",
@@ -4133,16 +4094,19 @@
   },
   {
     "name": "oxc",
-    "file_name": [".oxlintrc.json",
+    "file_name": [
+      ".oxlintrc.json",
       ".oxlintrc.jsonc",
       ".oxfmtrc.json",
       ".oxfmtrc.jsonc",
       "oxlint.config.ts",
-      "oxfmt.config.ts"]
+      "oxfmt.config.ts"
+    ]
   },
   {
     "name": "packship",
-    "file_name": [".packshiprc",
+    "file_name": [
+      ".packshiprc",
       ".packshiprc.json",
       ".packshiprc.js",
       ".packshiprc.ts",
@@ -4150,7 +4114,8 @@
       "packship.config.ts",
       "packship.config.mjs",
       "packship.config.mts",
-      "packship.config.json"]
+      "packship.config.json"
+    ]
   },
   {
     "name": "palette",
@@ -4158,7 +4123,12 @@
   },
   {
     "name": "payload",
-    "file_name": ["payload.config.js", "payload.config.mjs", "payload.config.ts", "payload.config.mts"]
+    "file_name": [
+      "payload.config.js",
+      "payload.config.mjs",
+      "payload.config.ts",
+      "payload.config.mts"
+    ]
   },
   {
     "name": "pdm",
@@ -4204,14 +4174,16 @@
   },
   {
     "name": "remark",
-    "file_name": [".remarkrc",
+    "file_name": [
+      ".remarkrc",
       ".remarkrc.cjs",
       ".remarkrc.js",
       ".remarkrc.json",
       ".remarkrc.mjs",
       ".remarkrc.yaml",
       ".remarkrc.yml",
-      ".remarkignore"]
+      ".remarkignore"
+    ]
   },
   {
     "name": "roblox",
@@ -4219,7 +4191,8 @@
   },
   {
     "name": "rocket",
-    "file_name": [".release-it.json",
+    "file_name": [
+      ".release-it.json",
       ".release-it.ts",
       ".release-it.js",
       ".release-it.cjs",
@@ -4228,7 +4201,8 @@
       ".release-it.toml",
       "release.toml",
       "release-plz.toml",
-      ".release-plz.toml"]
+      ".release-plz.toml"
+    ]
   },
   {
     "name": "rojo",
@@ -4294,7 +4268,16 @@
   },
   {
     "name": "subtitles",
-    "file_extensions": ["srt", "ssa", "ttml", "sbv", "dfxp", "vtt", "sub", "ass"]
+    "file_extensions": [
+      "srt",
+      "ssa",
+      "ttml",
+      "sbv",
+      "dfxp",
+      "vtt",
+      "sub",
+      "ass"
+    ]
   },
   {
     "name": "swagger",
@@ -4307,12 +4290,14 @@
   },
   {
     "name": "taskfile",
-    "file_name": ["taskfile.yml",
+    "file_name": [
+      "taskfile.yml",
       "taskfile.yaml",
       "taskfile.dist.yml",
       "taskfile.dist.yaml",
       ".taskrc.yml",
-      ".taskrc.yaml"],
+      ".taskrc.yaml"
+    ],
     "file_extensions": ["taskfile.yml", "taskfile.yaml"]
   },
   {
@@ -4337,14 +4322,16 @@
   },
   {
     "name": "tsdown",
-    "file_name": ["tsdown.config.ts",
+    "file_name": [
+      "tsdown.config.ts",
       "tsdown.config.mts",
       "tsdown.config.cts",
       "tsdown.config.js",
       "tsdown.config.mjs",
       "tsdown.config.cjs",
       "tsdown.config.json",
-      "tsdown.config"]
+      "tsdown.config"
+    ]
   },
   {
     "name": "tsil",
@@ -4372,7 +4359,14 @@
   },
   {
     "name": "vanilla-extract",
-    "file_extensions": ["css.ts", "css.js", "css.cjs", "css.mjs", "css.tsx", "css.jsx"]
+    "file_extensions": [
+      "css.ts",
+      "css.js",
+      "css.cjs",
+      "css.mjs",
+      "css.tsx",
+      "css.jsx"
+    ]
   },
   {
     "name": "varnish",
@@ -4400,13 +4394,15 @@
   },
   {
     "name": "werf",
-    "file_name": ["werf.yaml",
+    "file_name": [
+      "werf.yaml",
       "werf.yml",
       "werf-giterminism.yaml",
       "werf-giterminism.yml",
       "werf-includes.lock",
       "werf-includes.yaml",
-      "werf-includes.yml"]
+      "werf-includes.yml"
+    ]
   },
   {
     "name": "wrangler",
@@ -4434,12 +4430,14 @@
   },
   {
     "name": "astro-config",
-    "file_name": ["astro.config.js",
+    "file_name": [
+      "astro.config.js",
       "astro.config.mjs",
       "astro.config.cjs",
       "astro.config.ts",
       "astro.config.cts",
-      "astro.config.mts"]
+      "astro.config.mts"
+    ]
   },
   {
     "name": "nx",
@@ -4467,7 +4465,8 @@
   },
   {
     "name": "license",
-    "file_name": ["license",
+    "file_name": [
+      "license",
       "license-agpl",
       "license-apache",
       "license-bsd",
@@ -4494,5 +4493,7 @@
       "copyright",
       "copyright.md",
       "copyright.rst",
-      "copyright.txt"]
-  }]
+      "copyright.txt"
+    ]
+  }
+]

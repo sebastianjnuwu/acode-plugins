@@ -1,20 +1,24 @@
-[{
-  "name": "folder-xml",
-  "folder_name": ["xml"]
-},
+[
+  {
+    "name": "folder-xml",
+    "folder_name": ["xml"]
+  },
   {
     "name": "folder-src",
-    "folder_name": ["src",
+    "folder_name": [
+      "src",
       "srcs",
       "source",
       "sources",
       "code",
       "dev",
-      "development"]
+      "development"
+    ]
   },
   {
     "name": "folder-dist",
-    "folder_name": ["dist",
+    "folder_name": [
+      "dist",
       "out",
       "build",
       "release",
@@ -24,22 +28,16 @@
       "builds",
       "distribution",
       "built",
-      "compiled"]
+      "compiled"
+    ]
   },
   {
     "name": "folder-css",
-    "folder_name": ["css",
-      "stylesheet",
-      "stylesheets",
-      "style",
-      "styles"]
+    "folder_name": ["css", "stylesheet", "stylesheets", "style", "styles"]
   },
   {
     "name": "folder-sass",
-    "folder_name": ["sass",
-      "_sass",
-      "scss",
-      "_scss"]
+    "folder_name": ["sass", "_sass", "scss", "_scss"]
   },
   {
     "name": "folder-images",
@@ -67,21 +65,18 @@
       "pic",
       "pics",
       "picture",
-      "pictures"
-    ,
+      "pictures",
       "photo",
       "photos",
       "photograph",
       "photographs",
       "texture",
-      "textures"]
+      "textures"
+    ]
   },
   {
     "name": "folder-scripts",
-    "folder_name": ["script",
-      "scripts",
-      "scripting",
-      "xtask"]
+    "folder_name": ["script", "scripts", "scripting", "xtask"]
   },
   {
     "name": "folder-node",
@@ -89,25 +84,15 @@
   },
   {
     "name": "folder-javascript",
-    "folder_name": ["js",
-      "javascript",
-      "javascripts",
-      "cjs",
-      "mjs"]
+    "folder_name": ["js", "javascript", "javascripts", "cjs", "mjs"]
   },
   {
     "name": "folder-json",
-    "folder_name": ["json",
-      "jsons",
-      "jsonc",
-      "jsonl"]
+    "folder_name": ["json", "jsons", "jsonc", "jsonl"]
   },
   {
     "name": "folder-font",
-    "folder_name": ["font",
-      "fonts",
-      "typeface",
-      "typefaces"]
+    "folder_name": ["font", "fonts", "typeface", "typefaces"]
   },
   {
     "name": "folder-bower",
@@ -125,21 +110,18 @@
       "__fixtures__",
       "__test__",
       "spec",
-      "specs"
-    ,
+      "specs",
       "snapshots",
-      "testfiles"]
+      "testfiles"
+    ]
   },
   {
     "name": "folder-jinja",
-    "folder_name": ["jinja",
-      "jinja2",
-      "j2"]
+    "folder_name": ["jinja", "jinja2", "j2"]
   },
   {
     "name": "folder-markdown",
-    "folder_name": ["markdown",
-      "md"]
+    "folder_name": ["markdown", "md"]
   },
   {
     "name": "folder-php",
@@ -167,30 +149,31 @@
       "post",
       "posts",
       "article",
-      "articles"
-    ,
+      "articles",
       "wiki",
       "news",
       "blog",
       "knowledge",
       "diary",
       "note",
-      "notes"]
+      "notes"
+    ]
   },
   {
     "name": "folder-git",
-    "folder_name": [".git",
+    "folder_name": [
+      ".git",
       "patches",
       "githooks",
       ".githooks",
       "submodules",
       ".submodules",
-      "git"]
+      "git"
+    ]
   },
   {
     "name": "folder-github",
-    "folder_name": [".github",
-      "github"]
+    "folder_name": [".github", "github"]
   },
   {
     "name": "folder-gitlab",
@@ -198,21 +181,20 @@
   },
   {
     "name": "folder-vscode",
-    "folder_name": [".vscode",
-      ".vscode-test",
-      "vscode",
-      "vscode-test"]
+    "folder_name": [".vscode", ".vscode-test", "vscode", "vscode-test"]
   },
   {
     "name": "folder-views",
-    "folder_name": ["view",
+    "folder_name": [
+      "view",
       "views",
       "screen",
       "screens",
       "page",
       "pages",
       "public_html",
-      "html"]
+      "html"
+    ]
   },
   {
     "name": "folder-vue",
@@ -224,11 +206,7 @@
   },
   {
     "name": "folder-expo",
-    "folder_name": [".expo",
-      ".expo-shared",
-      "expo",
-      "expo-shared",
-      "eas"]
+    "folder_name": [".expo", ".expo-shared", "expo", "expo-shared", "eas"]
   },
   {
     "name": "folder-config",
@@ -246,8 +224,7 @@
       ".setting",
       "settings",
       ".settings",
-      "META-INF"
-    ,
+      "META-INF",
       "option",
       "options",
       "pref",
@@ -255,7 +232,8 @@
       "preference",
       "preferences",
       "props",
-      "properties"]
+      "properties"
+    ]
   },
   {
     "name": "folder-i18n",
@@ -273,21 +251,17 @@
       "translation",
       "translate",
       "translations",
-      ".tx"
-    ,
-      "tx"]
+      ".tx",
+      "tx"
+    ]
   },
   {
     "name": "folder-components",
-    "folder_name": ["components",
-      "widget",
-      "widgets",
-      "fragments"]
+    "folder_name": ["components", "widget", "widgets", "fragments"]
   },
   {
     "name": "folder-verdaccio",
-    "folder_name": [".verdaccio",
-      "verdaccio"]
+    "folder_name": [".verdaccio", "verdaccio"]
   },
   {
     "name": "folder-aurelia",
@@ -295,18 +269,21 @@
   },
   {
     "name": "folder-resource",
-    "folder_name": ["resource",
+    "folder_name": [
+      "resource",
       "resources",
       "res",
       "asset",
       "assets",
       "static",
       "report",
-      "reports"]
+      "reports"
+    ]
   },
   {
     "name": "folder-lib",
-    "folder_name": ["lib",
+    "folder_name": [
+      "lib",
       "libs",
       "library",
       "libraries",
@@ -317,11 +294,13 @@
       "lib64",
       "external",
       "externals",
-      "crates"]
+      "crates"
+    ]
   },
   {
     "name": "folder-theme",
-    "folder_name": ["themes",
+    "folder_name": [
+      "themes",
       "theme",
       "color",
       "colors",
@@ -330,12 +309,12 @@
       "colour",
       "colours",
       "palette",
-      "palettes"]
+      "palettes"
+    ]
   },
   {
     "name": "folder-webpack",
-    "folder_name": ["webpack",
-      ".webpack"]
+    "folder_name": ["webpack", ".webpack"]
   },
   {
     "name": "folder-global",
@@ -343,7 +322,8 @@
   },
   {
     "name": "folder-public",
-    "folder_name": ["_site",
+    "folder_name": [
+      "_site",
       "public",
       "www",
       "wwwroot",
@@ -353,25 +333,25 @@
       "browser",
       "browsers",
       "websites",
-      "proxy"]
+      "proxy"
+    ]
   },
   {
     "name": "folder-include",
-    "folder_name": ["include",
+    "folder_name": [
+      "include",
       "includes",
       "_includes",
       "inc",
       "partials",
       "_partials",
       "partial",
-      "inc64"]
+      "inc64"
+    ]
   },
   {
     "name": "folder-docker",
-    "folder_name": ["docker",
-      "dockerfiles",
-      ".docker",
-      "dockerhub"]
+    "folder_name": ["docker", "dockerfiles", ".docker", "dockerhub"]
   },
   {
     "name": "folder-ngrx-effects",
@@ -383,13 +363,11 @@
   },
   {
     "name": "folder-ngrx-state",
-    "folder_name": ["states",
-      "state"]
+    "folder_name": ["states", "state"]
   },
   {
     "name": "folder-ngrx-reducer",
-    "folder_name": ["reducers",
-      "reducer"]
+    "folder_name": ["reducers", "reducer"]
   },
   {
     "name": "folder-ngrx-actions",
@@ -405,12 +383,14 @@
   },
   {
     "name": "folder-redux-reducer",
-    "folder_name": ["reducers",
+    "folder_name": [
+      "reducers",
       "reducer",
       "redux-reducer",
       "redux-reducers",
       "redux",
-      "redux-toolkit"]
+      "redux-toolkit"
+    ]
   },
   {
     "name": "folder-redux-actions",
@@ -418,25 +398,20 @@
   },
   {
     "name": "folder-redux-selector",
-    "folder_name": ["selectors",
-      "selector"]
+    "folder_name": ["selectors", "selector"]
   },
   {
     "name": "folder-redux-store",
-    "folder_name": ["store",
-      "stores"]
+    "folder_name": ["store", "stores"]
   },
   {
     "name": "folder-react-components",
-    "folder_name": ["components",
-      "react",
-      "jsx",
-      "reactjs",
-      "react-components"]
+    "folder_name": ["components", "react", "jsx", "reactjs", "react-components"]
   },
   {
     "name": "folder-database",
-    "folder_name": ["db",
+    "folder_name": [
+      "db",
       "database",
       "databases",
       "sql",
@@ -444,13 +419,12 @@
       "_data",
       "redis",
       "redis-db",
-      "redislabs"]
+      "redislabs"
+    ]
   },
   {
     "name": "folder-log",
-    "folder_name": ["log",
-      "logs",
-      "logging"]
+    "folder_name": ["log", "logs", "logging"]
   },
   {
     "name": "folder-target",
@@ -458,24 +432,16 @@
   },
   {
     "name": "folder-temp",
-    "folder_name": ["temp",
-      ".temp",
-      "tmp",
-      ".tmp",
-      "cached",
-      "cache",
-      ".cache"]
+    "folder_name": ["temp", ".temp", "tmp", ".tmp", "cached", "cache", ".cache"]
   },
   {
     "name": "folder-aws",
-    "folder_name": ["aws",
-      ".aws",
-      "azure",
-      "gcp"]
+    "folder_name": ["aws", ".aws", "azure", "gcp"]
   },
   {
     "name": "folder-audio",
-    "folder_name": ["aud",
+    "folder_name": [
+      "aud",
       "auds",
       "audio",
       "audios",
@@ -488,36 +454,32 @@
       "voices",
       "recordings",
       "playlist",
-      "playlists"]
+      "playlists"
+    ]
   },
   {
     "name": "folder-video",
-    "folder_name": ["vid",
+    "folder_name": [
+      "vid",
       "vids",
       "video",
       "videos",
       "movie",
       "movies",
-      "media"]
+      "media"
+    ]
   },
   {
     "name": "folder-kubernetes",
-    "folder_name": ["kubernetes",
-      ".kubernetes",
-      "k8s",
-      ".k8s"]
+    "folder_name": ["kubernetes", ".kubernetes", "k8s", ".k8s"]
   },
   {
     "name": "folder-import",
-    "folder_name": ["import",
-      "imports",
-      "imported"]
+    "folder_name": ["import", "imports", "imported"]
   },
   {
     "name": "folder-export",
-    "folder_name": ["export",
-      "exports",
-      "exported"]
+    "folder_name": ["export", "exports", "exported"]
   },
   {
     "name": "folder-wakatime",
@@ -529,14 +491,11 @@
   },
   {
     "name": "folder-wordpress",
-    "folder_name": [".wordpress-org",
-      "wp-content",
-      "wordpress-org"]
+    "folder_name": [".wordpress-org", "wp-content", "wordpress-org"]
   },
   {
     "name": "folder-gradle",
-    "folder_name": ["gradle",
-      ".gradle"]
+    "folder_name": ["gradle", ".gradle"]
   },
   {
     "name": "folder-coverage",
@@ -549,29 +508,26 @@
       "integration-test",
       "integration-tests",
       "__integration-test__",
-      "__integration-tests__"
-    ,
+      "__integration-tests__",
       "nyc-output",
-      "nyc_output"]
+      "nyc_output"
+    ]
   },
   {
     "name": "folder-class",
-    "folder_name": ["class",
-      "classes",
-      "model",
-      "models",
-      "schemas",
-      "schema"]
+    "folder_name": ["class", "classes", "model", "models", "schemas", "schema"]
   },
   {
     "name": "folder-other",
-    "folder_name": ["other",
+    "folder_name": [
+      "other",
       "others",
       "misc",
       "miscellaneous",
       "extra",
       "extras",
-      "etc"]
+      "etc"
+    ]
   },
   {
     "name": "folder-lua",
@@ -579,36 +535,39 @@
   },
   {
     "name": "folder-typescript",
-    "folder_name": ["typescript",
+    "folder_name": [
+      "typescript",
       "ts",
       "typings",
       "@types",
       "types",
       "cts",
-      "mts"]
+      "mts"
+    ]
   },
   {
     "name": "folder-graphql",
-    "folder_name": ["graphql",
-      "gql"]
+    "folder_name": ["graphql", "gql"]
   },
   {
     "name": "folder-routes",
-    "folder_name": ["routes",
+    "folder_name": [
+      "routes",
       "router",
       "routers",
       "navigation",
       "navigations",
-      "routing"]
+      "routing"
+    ]
   },
   {
     "name": "folder-ci",
-    "folder_name": [".ci",
-      "ci"]
+    "folder_name": [".ci", "ci"]
   },
   {
     "name": "folder-benchmark",
-    "folder_name": ["benchmark",
+    "folder_name": [
+      "benchmark",
       "benchmarks",
       "performance",
       "measure",
@@ -617,11 +576,13 @@
       "bench",
       "benches",
       "perf",
-      "profiling"]
+      "profiling"
+    ]
   },
   {
     "name": "folder-messages",
-    "folder_name": ["messages",
+    "folder_name": [
+      "messages",
       "messaging",
       "forum",
       "chat",
@@ -630,7 +591,8 @@
       "conversations",
       "message",
       "dialog",
-      "dialogs"]
+      "dialogs"
+    ]
   },
   {
     "name": "folder-less",
@@ -638,21 +600,25 @@
   },
   {
     "name": "folder-gulp",
-    "folder_name": ["gulp",
+    "folder_name": [
+      "gulp",
       "gulp-tasks",
       "gulpfile.js",
       "gulpfile.mjs",
       "gulpfile.ts",
       "gulpfile.babel.js",
-      "gulpfiles"]
+      "gulpfiles"
+    ]
   },
   {
     "name": "folder-python",
-    "folder_name": ["python",
+    "folder_name": [
+      "python",
       "__pycache__",
       ".pytest_cache",
       "pycache",
-      "pytest_cache"]
+      "pytest_cache"
+    ]
   },
   {
     "name": "folder-mojo",
@@ -660,9 +626,7 @@
   },
   {
     "name": "folder-debug",
-    "folder_name": ["debug",
-      "debugging",
-      "debugger"]
+    "folder_name": ["debug", "debugging", "debugger"]
   },
   {
     "name": "folder-fastlane",
@@ -679,18 +643,17 @@
       "addon",
       "addons",
       "module",
-      "modules"
-    ,
+      "modules",
       "mod",
       "mods",
       "modding",
       "addin",
-      "addins"]
+      "addins"
+    ]
   },
   {
     "name": "folder-middleware",
-    "folder_name": ["middleware",
-      "middlewares"]
+    "folder_name": ["middleware", "middlewares"]
   },
   {
     "name": "folder-controller",
@@ -702,9 +665,9 @@
       "provider",
       "providers",
       "handler",
-      "handlers"
-    ,
-      "controls"]
+      "handlers",
+      "controls"
+    ]
   },
   {
     "name": "folder-ansible",
@@ -712,28 +675,24 @@
   },
   {
     "name": "folder-server",
-    "folder_name": ["server",
+    "folder_name": [
+      "server",
       "servers",
       "backend",
       "backends",
       "inventory",
       "inventories",
       "infrastructure",
-      "infra"]
+      "infra"
+    ]
   },
   {
     "name": "folder-client",
-    "folder_name": ["client",
-      "clients",
-      "frontend",
-      "pwa",
-      "frontends",
-      "spa"]
+    "folder_name": ["client", "clients", "frontend", "pwa", "frontends", "spa"]
   },
   {
     "name": "folder-tasks",
-    "folder_name": ["tasks",
-      "tickets"]
+    "folder_name": ["tasks", "tickets"]
   },
   {
     "name": "folder-android",
@@ -745,19 +704,16 @@
   },
   {
     "name": "folder-upload",
-    "folder_name": ["uploads",
-      "upload"]
+    "folder_name": ["uploads", "upload"]
   },
   {
     "name": "folder-download",
-    "folder_name": ["downloads",
-      "download",
-      "downloader",
-      "downloaders"]
+    "folder_name": ["downloads", "download", "downloader", "downloaders"]
   },
   {
     "name": "folder-tools",
-    "folder_name": ["tools",
+    "folder_name": [
+      "tools",
       "toolkit",
       "toolkits",
       "toolbox",
@@ -765,37 +721,28 @@
       "tooling",
       "devtools",
       "kit",
-      "kits"]
+      "kits"
+    ]
   },
   {
     "name": "folder-helper",
-    "folder_name": ["helpers",
-      "helper"]
+    "folder_name": ["helpers", "helper"]
   },
   {
     "name": "folder-serverless",
-    "folder_name": [".serverless",
-      "serverless"]
+    "folder_name": [".serverless", "serverless"]
   },
   {
     "name": "folder-api",
-    "folder_name": ["api",
-      "apis",
-      "restapi"]
+    "folder_name": ["api", "apis", "restapi"]
   },
   {
     "name": "folder-app",
-    "folder_name": ["app",
-      "apps",
-      "application",
-      "applications"]
+    "folder_name": ["app", "apps", "application", "applications"]
   },
   {
     "name": "folder-apollo",
-    "folder_name": ["apollo",
-      "apollo-client",
-      "apollo-cache",
-      "apollo-config"]
+    "folder_name": ["apollo", "apollo-client", "apollo-cache", "apollo-config"]
   },
   {
     "name": "folder-archive",
@@ -810,52 +757,35 @@
   },
   {
     "name": "folder-batch",
-    "folder_name": ["batch",
-      "batchs",
-      "batches"]
+    "folder_name": ["batch", "batchs", "batches"]
   },
   {
     "name": "folder-buildkite",
-    "folder_name": ["buildkite",
-      ".buildkite"]
+    "folder_name": ["buildkite", ".buildkite"]
   },
   {
     "name": "folder-cluster",
-    "folder_name": ["cluster",
-      "clusters"]
+    "folder_name": ["cluster", "clusters"]
   },
   {
     "name": "folder-command",
-    "folder_name": ["command",
-      "commands",
-      "cmd",
-      "cli",
-      "clis",
-      "commandline"]
+    "folder_name": ["command", "commands", "cmd", "cli", "clis", "commandline"]
   },
   {
     "name": "folder-constant",
-    "folder_name": ["constant",
-      "constants",
-      "const",
-      "consts"]
+    "folder_name": ["constant", "constants", "const", "consts"]
   },
   {
     "name": "folder-container",
-    "folder_name": ["container",
-      "containers",
-      ".devcontainer",
-      "devcontainer"]
+    "folder_name": ["container", "containers", ".devcontainer", "devcontainer"]
   },
   {
     "name": "folder-content",
-    "folder_name": ["content",
-      "contents"]
+    "folder_name": ["content", "contents"]
   },
   {
     "name": "folder-context",
-    "folder_name": ["context",
-      "contexts"]
+    "folder_name": ["context", "contexts"]
   },
   {
     "name": "folder-core",
@@ -863,35 +793,36 @@
   },
   {
     "name": "folder-delta",
-    "folder_name": ["delta",
-      "deltas",
-      "changes"]
+    "folder_name": ["delta", "deltas", "changes"]
   },
   {
     "name": "folder-dump",
-    "folder_name": ["dump",
-      "dumps"]
+    "folder_name": ["dump", "dumps"]
   },
   {
     "name": "folder-examples",
-    "folder_name": ["demo",
+    "folder_name": [
+      "demo",
       "demos",
       "example",
       "examples",
       "sample",
       "samples",
-      "sample-data"]
+      "sample-data"
+    ]
   },
   {
     "name": "folder-environment",
-    "folder_name": [".env",
+    "folder_name": [
+      ".env",
       ".environment",
       "env",
       "envs",
       "environment",
       "environments",
       ".venv",
-      "venv"]
+      "venv"
+    ]
   },
   {
     "name": "folder-functions",
@@ -908,62 +839,54 @@
       "calc",
       "calcs",
       "calculation",
-      "calculations"
-    ,
+      "calculations",
       "composable",
-      "composables"]
+      "composables"
+    ]
   },
   {
     "name": "folder-generator",
-    "folder_name": ["generator",
+    "folder_name": [
+      "generator",
       "generators",
       "generated",
       "cfn-gen",
       "gen",
       "gens",
-      "auto"]
-  },
-  {
-    "name": "folder-hook",
-    "folder_name": [
-      "hook",
-      "hooks"
+      "auto"
     ]
   },
   {
+    "name": "folder-hook",
+    "folder_name": ["hook", "hooks"]
+  },
+  {
     "name": "folder-job",
-    "folder_name": ["job",
-      "jobs"]
+    "folder_name": ["job", "jobs"]
   },
   {
     "name": "folder-keys",
-    "folder_name": ["keys",
+    "folder_name": [
+      "keys",
       "key",
       "token",
       "tokens",
       "jwt",
       "secret",
-      "secrets"]
+      "secrets"
+    ]
   },
   {
     "name": "folder-layout",
-    "folder_name": ["layout",
-      "layouts",
-      "_layouts"]
+    "folder_name": ["layout", "layouts", "_layouts"]
   },
   {
     "name": "folder-mail",
-    "folder_name": ["mail",
-      "mails",
-      "email",
-      "emails",
-      "smtp",
-      "mailers"]
+    "folder_name": ["mail", "mails", "email", "emails", "smtp", "mailers"]
   },
   {
     "name": "folder-mappings",
-    "folder_name": ["mappings",
-      "mapping"]
+    "folder_name": ["mappings", "mapping"]
   },
   {
     "name": "folder-meta",
@@ -971,75 +894,60 @@
   },
   {
     "name": "folder-changesets",
-    "folder_name": [".changesets",
-      ".changeset",
-      "changesets",
-      "changeset"]
+    "folder_name": [".changesets", ".changeset", "changesets", "changeset"]
   },
   {
     "name": "folder-packages",
-    "folder_name": ["package",
+    "folder_name": [
+      "package",
       "packages",
       "pkg",
       "pkgs",
       "serverpackages",
       "devpackages",
-      "dependencies"]
+      "dependencies"
+    ]
   },
   {
     "name": "folder-shared",
-    "folder_name": ["shared",
-      "common"]
+    "folder_name": ["shared", "common"]
   },
   {
     "name": "folder-shader",
-    "folder_name": ["glsl",
-      "hlsl",
-      "shader",
-      "shaders"]
+    "folder_name": ["glsl", "hlsl", "shader", "shaders"]
   },
   {
     "name": "folder-stack",
-    "folder_name": ["stack",
-      "stacks"]
+    "folder_name": ["stack", "stacks"]
   },
   {
     "name": "folder-template",
-    "folder_name": ["template",
+    "folder_name": [
+      "template",
       "templates",
       "github/ISSUE_TEMPLATE",
-      "github/PULL_REQUEST_TEMPLATE"]
+      "github/PULL_REQUEST_TEMPLATE"
+    ]
   },
   {
     "name": "folder-utils",
-    "folder_name": ["util",
-      "utils",
-      "utility",
-      "utilities"]
+    "folder_name": ["util", "utils", "utility", "utilities"]
   },
   {
     "name": "folder-supabase",
-    "folder_name": ["supabase",
-      ".supabase"]
+    "folder_name": ["supabase", ".supabase"]
   },
   {
     "name": "folder-private",
-    "folder_name": ["private",
-      ".private"]
+    "folder_name": ["private", ".private"]
   },
   {
     "name": "folder-error",
-    "folder_name": ["error",
-      "errors",
-      "err",
-      "errs",
-      "crash",
-      "crashes"]
+    "folder_name": ["error", "errors", "err", "errs", "crash", "crashes"]
   },
   {
     "name": "folder-event",
-    "folder_name": ["event",
-      "events"]
+    "folder_name": ["event", "events"]
   },
   {
     "name": "folder-secure",
@@ -1052,16 +960,15 @@
       "certs",
       "certificate",
       "certificates",
-      "ssl"
-    ,
+      "ssl",
       "cipher",
       "cypher",
-      "tls"]
+      "tls"
+    ]
   },
   {
     "name": "folder-custom",
-    "folder_name": ["custom",
-      "customs"]
+    "folder_name": ["custom", "customs"]
   },
   {
     "name": "folder-mock",
@@ -1082,15 +989,11 @@
   },
   {
     "name": "folder-syntax",
-    "folder_name": ["syntax",
-      "syntaxes",
-      "spellcheck",
-      "spellcheckers"]
+    "folder_name": ["syntax", "syntaxes", "spellcheck", "spellcheckers"]
   },
   {
     "name": "folder-vm",
-    "folder_name": ["vm",
-      "vms"]
+    "folder_name": ["vm", "vms"]
   },
   {
     "name": "folder-stylus",
@@ -1102,26 +1005,31 @@
   },
   {
     "name": "folder-rules",
-    "folder_name": ["rule",
+    "folder_name": [
+      "rule",
       "rules",
       "validation",
       "validations",
       "validator",
-      "validators"]
+      "validators"
+    ]
   },
   {
     "name": "folder-review",
-    "folder_name": ["review",
+    "folder_name": [
+      "review",
       "reviews",
       "revisal",
       "revisals",
       "reviewed",
       "preview",
-      "previews"]
+      "previews"
+    ]
   },
   {
     "name": "folder-animation",
-    "folder_name": ["anim",
+    "folder_name": [
+      "anim",
       "anims",
       "animation",
       "animations",
@@ -1131,12 +1039,12 @@
       "transition",
       "transitions",
       "easing",
-      "easings"]
+      "easings"
+    ]
   },
   {
     "name": "folder-guard",
-    "folder_name": ["guard",
-      "guards"]
+    "folder_name": ["guard", "guards"]
   },
   {
     "name": "folder-prisma",
@@ -1144,27 +1052,19 @@
   },
   {
     "name": "folder-pipe",
-    "folder_name": ["pipe",
-      "pipes",
-      "pipeline",
-      "pipelines"]
+    "folder_name": ["pipe", "pipes", "pipeline", "pipelines"]
   },
   {
     "name": "folder-svg",
-    "folder_name": ["svg",
-      "svgs",
-      "vector",
-      "vectors"]
+    "folder_name": ["svg", "svgs", "vector", "vectors"]
   },
   {
     "name": "folder-vuex-store",
-    "folder_name": ["store",
-      "stores"]
+    "folder_name": ["store", "stores"]
   },
   {
     "name": "folder-nuxt",
-    "folder_name": ["nuxt",
-      ".nuxt"]
+    "folder_name": ["nuxt", ".nuxt"]
   },
   {
     "name": "folder-vue-directives",
@@ -1176,17 +1076,18 @@
   },
   {
     "name": "folder-terraform",
-    "folder_name": ["terraform",
-      ".terraform"]
+    "folder_name": ["terraform", ".terraform"]
   },
   {
     "name": "folder-mobile",
-    "folder_name": ["mobile",
+    "folder_name": [
+      "mobile",
       "mobiles",
       "portable",
       "portability",
       "phone",
-      "phones"]
+      "phones"
+    ]
   },
   {
     "name": "folder-stencil",
@@ -1194,21 +1095,15 @@
   },
   {
     "name": "folder-firebase",
-    "folder_name": ["firebase",
-      ".firebase"]
+    "folder_name": ["firebase", ".firebase"]
   },
   {
     "name": "folder-svelte",
-    "folder_name": ["svelte",
-      ".svelte-kit",
-      "svelte-kit"]
+    "folder_name": ["svelte", ".svelte-kit", "svelte-kit"]
   },
   {
     "name": "folder-update",
-    "folder_name": ["update",
-      "updates",
-      "upgrade",
-      "upgrades"]
+    "folder_name": ["update", "updates", "upgrade", "upgrades"]
   },
   {
     "name": "folder-intellij",
@@ -1216,10 +1111,12 @@
   },
   {
     "name": "folder-azure-pipelines",
-    "folder_name": [".azure-pipelines",
+    "folder_name": [
+      ".azure-pipelines",
       ".azure-pipelines-ci",
       "azure-pipelines",
-      "azure-pipelines-ci"]
+      "azure-pipelines-ci"
+    ]
   },
   {
     "name": "folder-mjml",
@@ -1227,12 +1124,14 @@
   },
   {
     "name": "folder-admin",
-    "folder_name": ["admin",
+    "folder_name": [
+      "admin",
       "manager",
       "moderator",
       "admins",
       "managers",
-      "moderators"]
+      "moderators"
+    ]
   },
   {
     "name": "folder-scala",
@@ -1240,12 +1139,14 @@
   },
   {
     "name": "folder-connection",
-    "folder_name": ["connection",
+    "folder_name": [
+      "connection",
       "connections",
       "integration",
       "integrations",
       "remote",
-      "remotes"]
+      "remotes"
+    ]
   },
   {
     "name": "folder-quasar",
@@ -1261,56 +1162,42 @@
   },
   {
     "name": "folder-yarn",
-    "folder_name": ["yarn",
-      ".yarn"]
+    "folder_name": ["yarn", ".yarn"]
   },
   {
     "name": "folder-husky",
-    "folder_name": ["husky",
-      ".husky"]
+    "folder_name": ["husky", ".husky"]
   },
   {
     "name": "folder-storybook",
-    "folder_name": [".storybook",
-      "storybook",
-      "stories",
-      "__stories__"]
+    "folder_name": [".storybook", "storybook", "stories", "__stories__"]
   },
   {
     "name": "folder-base",
-    "folder_name": ["base",
-      ".base",
-      "bases"]
+    "folder_name": ["base", ".base", "bases"]
   },
   {
     "name": "folder-cart",
-    "folder_name": ["cart",
-      "shopping-cart",
-      "shopping",
-      "shop"]
+    "folder_name": ["cart", "shopping-cart", "shopping", "shop"]
   },
   {
     "name": "folder-home",
-    "folder_name": ["home",
-      ".home",
-      "start",
-      ".start",
-      "main",
-      "landing"]
+    "folder_name": ["home", ".home", "start", ".start", "main", "landing"]
   },
   {
     "name": "folder-project",
-    "folder_name": ["project",
+    "folder_name": [
+      "project",
       "projects",
       ".project",
       ".projects",
       "proj",
-      "projs"]
+      "projs"
+    ]
   },
   {
     "name": "folder-interface",
-    "folder_name": ["interface",
-      "interfaces"]
+    "folder_name": ["interface", "interfaces"]
   },
   {
     "name": "folder-netlify",
@@ -1331,27 +1218,19 @@
   },
   {
     "name": "folder-queue",
-    "folder_name": ["queue",
-      "queues",
-      "bull",
-      "mq"]
+    "folder_name": ["queue", "queues", "bull", "mq"]
   },
   {
     "name": "folder-vercel",
-    "folder_name": ["vercel",
-      ".vercel",
-      "now",
-      ".now"]
+    "folder_name": ["vercel", ".vercel", "now", ".now"]
   },
   {
     "name": "folder-cypress",
-    "folder_name": ["cypress",
-      ".cypress"]
+    "folder_name": ["cypress", ".cypress"]
   },
   {
     "name": "folder-decorators",
-    "folder_name": ["decorator",
-      "decorators"]
+    "folder_name": ["decorator", "decorators"]
   },
   {
     "name": "folder-java",
@@ -1359,13 +1238,11 @@
   },
   {
     "name": "folder-resolver",
-    "folder_name": ["resolver",
-      "resolvers"]
+    "folder_name": ["resolver", "resolvers"]
   },
   {
     "name": "folder-angular",
-    "folder_name": ["angular",
-      ".angular"]
+    "folder_name": ["angular", ".angular"]
   },
   {
     "name": "folder-unity",
@@ -1373,41 +1250,27 @@
   },
   {
     "name": "folder-pdf",
-    "folder_name": ["pdf",
-      "pdfs"]
+    "folder_name": ["pdf", "pdfs"]
   },
   {
     "name": "folder-proto",
-    "folder_name": ["protobufs",
-      "proto",
-      "protobuf",
-      "protos"]
+    "folder_name": ["protobufs", "proto", "protobuf", "protos"]
   },
   {
     "name": "folder-plastic",
-    "folder_name": ["plastic",
-      ".plastic"]
+    "folder_name": ["plastic", ".plastic"]
   },
   {
     "name": "folder-gamemaker",
-    "folder_name": ["gamemaker",
-      "gamemaker2"]
+    "folder_name": ["gamemaker", "gamemaker2"]
   },
   {
     "name": "folder-mercurial",
-    "folder_name": [".hg",
-      "hghooks",
-      ".hghooks",
-      ".hgext",
-      "hg",
-      "hgext"]
+    "folder_name": [".hg", "hghooks", ".hghooks", ".hgext", "hg", "hgext"]
   },
   {
     "name": "folder-godot",
-    "folder_name": ["godot",
-      ".godot",
-      "godot-cpp",
-      ".godot-cpp"]
+    "folder_name": ["godot", ".godot", "godot-cpp", ".godot-cpp"]
   },
   {
     "name": "folder-appwrite",
@@ -1443,7 +1306,13 @@
   },
   {
     "name": "folder-blender",
-    "folder_name": ["blender", "blender-assets", "blender-files", "blender-project", "blender-models"]
+    "folder_name": [
+      "blender",
+      "blender-assets",
+      "blender-files",
+      "blender-project",
+      "blender-models"
+    ]
   },
   {
     "name": "folder-bloc",
@@ -1459,10 +1328,12 @@
   },
   {
     "name": "folder-cloud-functions",
-    "folder_name": ["cloud-functions",
+    "folder_name": [
+      "cloud-functions",
       "cloudfunctions",
       "firebase-cloud-functions",
-      "firebase-cloudfunctions"]
+      "firebase-cloudfunctions"
+    ]
   },
   {
     "name": "folder-cloudflare",
@@ -1510,7 +1381,13 @@
   },
   {
     "name": "folder-eslint",
-    "folder_name": ["eslint", "eslint-plugin", "eslint-plugins", "eslint-config", "eslint-configs"]
+    "folder_name": [
+      "eslint",
+      "eslint-plugin",
+      "eslint-plugins",
+      "eslint-config",
+      "eslint-configs"
+    ]
   },
   {
     "name": "folder-favicon",
@@ -1594,7 +1471,8 @@
   },
   {
     "name": "folder-linux",
-    "folder_name": ["linux",
+    "folder_name": [
+      "linux",
       "linuxbsd",
       "unix",
       "wsl",
@@ -1604,7 +1482,8 @@
       "deepin",
       "centos",
       "popos",
-      "mint"]
+      "mint"
+    ]
   },
   {
     "name": "folder-liquibase",
@@ -1620,7 +1499,8 @@
   },
   {
     "name": "folder-macos",
-    "folder_name": ["macos",
+    "folder_name": [
+      "macos",
       "mac",
       "osx",
       "DS_Store",
@@ -1630,7 +1510,8 @@
       "macbook",
       "macbook-air",
       "macosx",
-      "apple"]
+      "apple"
+    ]
   },
   {
     "name": "folder-metro",
@@ -1766,7 +1647,8 @@
   },
   {
     "name": "folder-windows",
-    "folder_name": ["windows",
+    "folder_name": [
+      "windows",
       "win",
       "win32",
       "windows11",
@@ -1776,7 +1658,8 @@
       "win11",
       "win10",
       "winxp",
-      "winnt"]
+      "winnt"
+    ]
   },
   {
     "name": "folder-zeabur",
@@ -1796,5 +1679,15 @@
   },
   {
     "name": "folder-backup",
-    "folder_name": ["bkp", "bkps", "bak", "baks", "backup", "backups", "back-up", "back-ups"]
-  }]
+    "folder_name": [
+      "bkp",
+      "bkps",
+      "bak",
+      "baks",
+      "backup",
+      "backups",
+      "back-up",
+      "back-ups"
+    ]
+  }
+]
