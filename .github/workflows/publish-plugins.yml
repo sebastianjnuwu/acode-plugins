@@ -75,7 +75,7 @@ jobs:
 
       - uses: actions/setup-go@v7
         with:
-          go-version: "1.23"
+          go-version: "1.27"
 
       - name: Build ${{ matrix.package }}
         working-directory: packages/${{ matrix.package }}/.acode/gobuild
