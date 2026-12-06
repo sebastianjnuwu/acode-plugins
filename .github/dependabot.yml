@@ -1,0 +1,33 @@
+﻿version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      github-actions:
+        patterns: ["*"]
+
+  - package-ecosystem: "npm"
+    directories:
+      - "/packages/acode-eruda"
+      - "/packages/material-icons"
+      - "/packages/symbols-icons"
+      - "/packages/theme-purple"
+    schedule:
+      interval: "monthly"
+    groups:
+      npm-dependencies:
+        patterns: ["*"]
+
+  - package-ecosystem: "gomod"
+    directories:
+      - "/packages/acode-eruda/.acode/gobuild"
+      - "/packages/material-icons/.acode/gobuild"
+      - "/packages/symbols-icons/.acode/gobuild"
+      - "/packages/theme-purple/.acode/gobuild"
+    schedule:
+      interval: "monthly"
+    groups:
+      go-dependencies:
+        patterns: ["*"]
