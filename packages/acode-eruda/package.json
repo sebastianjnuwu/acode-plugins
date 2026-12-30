@@ -12,7 +12,7 @@
     "format": "npx @biomejs/biome format --write"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10"
+    "@biomejs/biome": "^2.6.12"
   },
   "repository": {
     "type": "git",
